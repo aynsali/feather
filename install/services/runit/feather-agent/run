@@ -1,0 +1,12 @@
+#!/bin/sh
+# Feather agent (runit). Runs as root: it must be able to stop the child's
+# apps and read system state. Log: svlogd if present, else stdout to runsv.
+exec 2>&1
+mkdir -p /var/lib/feather
+if [ -f /etc/feather/agent.env ]; then
+	set -a
+	# shellcheck disable=SC1091
+	. /etc/feather/agent.env
+	set +a
+fi
+exec /usr/local/bin/feather-agent

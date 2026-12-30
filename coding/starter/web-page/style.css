@@ -1,0 +1,87 @@
+/* My first stylesheet — change the colours and see what happens!
+   No internet needed: system fonts only, nothing downloaded. */
+
+:root {
+  --ink: #1c1e26;
+  --muted: #5b6070;
+  --accent: #2f7d5b;
+  --card: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--ink);
+  /* Soft premium gradient — try your own two colours here */
+  background: linear-gradient(160deg, #e8f3ec 0%, #eef1f8 55%, #f7eef3 100%);
+}
+
+.card {
+  max-width: 560px;
+  width: 100%;
+  background: var(--card);
+  border-radius: 28px; /* squircle-ish corners, like the Feather apps */
+  padding: 40px 44px;
+  box-shadow: 0 24px 60px rgba(28, 30, 38, 0.12),
+              0 2px 8px rgba(28, 30, 38, 0.06);
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+h1 {
+  margin: 0 0 14px;
+  font-size: 40px;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.lead {
+  margin: 0 0 26px;
+  font-size: 17px;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+h2 { margin: 0 0 10px; font-size: 19px; }
+
+ul { margin: 0 0 26px; padding-left: 20px; line-height: 1.7; }
+
+code {
+  font-family: ui-monospace, "Cascadia Code", Consolas, monospace;
+  font-size: 0.92em;
+  background: #f0f2f5;
+  padding: 2px 7px;
+  border-radius: 7px;
+}
+
+kbd {
+  font-family: inherit;
+  font-size: 0.85em;
+  background: #f0f2f5;
+  border: 1px solid #d8dce4;
+  border-bottom-width: 2px;
+  border-radius: 6px;
+  padding: 1px 6px;
+}
+
+.tip {
+  margin: 0;
+  padding: 14px 16px;
+  border-radius: 16px;
+  background: #eef6f1;
+  color: #245c43;
+  line-height: 1.5;
+}

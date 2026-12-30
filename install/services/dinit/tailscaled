@@ -1,0 +1,7 @@
+# Tailscale daemon (dinit). NOTE: the tailscale-dinit package usually ships
+# its own service; install.sh only installs this fallback if none exists.
+type = process
+command = /usr/bin/tailscaled --state=/var/lib/tailscale/tailscaled.state --socket=/run/tailscale/tailscaled.sock
+restart = true
+logfile = /var/log/tailscaled.log
+depends-on = network

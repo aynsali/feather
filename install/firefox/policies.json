@@ -1,0 +1,1 @@
+{"policies":{"DisableFirefoxStudies":true,"DisableTelemetry":true,"DontCheckDefaultBrowser":true,"OverrideFirstRunPage":"","OverridePostUpdatePage":"","Proxy":{"HTTPProxy":"127.0.0.1:3128","Locked":true,"Mode":"manual","Passthrough":"localhost, 127.0.0.1","SSLProxy":"127.0.0.1:3128","UseProxyForDNS":true}}}

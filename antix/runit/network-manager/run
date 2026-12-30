@@ -1,0 +1,6 @@
+#!/bin/sh
+# NetworkManager (runit). Only use if you chose NM over antiX connman —
+# never run both managers on the same interface. See ../GUIDE.md.
+exec 2>&1
+mkdir -p /run/NetworkManager /var/lib/NetworkManager
+exec /usr/sbin/NetworkManager --no-daemon

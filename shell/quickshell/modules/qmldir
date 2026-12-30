@@ -1,0 +1,14 @@
+module Feather.Modules
+singleton Theme 1.0 Theme.qml
+singleton State 1.0 State.qml
+FeatherSlider 1.0 FeatherSlider.qml
+Card 1.0 Card.qml
+Rail 1.0 Rail.qml
+TopBar 1.0 TopBar.qml
+Launcher 1.0 Launcher.qml
+EdgeOsd 1.0 EdgeOsd.qml
+SurfaceWindow 1.0 SurfaceWindow.qml
+Dashboard 1.0 Dashboard.qml
+Ilm 1.0 Ilm.qml
+Build 1.0 Build.qml
+Misc 1.0 Misc.qml

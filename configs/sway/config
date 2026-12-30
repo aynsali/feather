@@ -1,0 +1,139 @@
+# Feather — Sway config (child surface, Artix, potato-first)
+# Vanilla Sway: NO backdrop blur, NO rounded window corners, NO shadows.
+# Glass is faked by the pre-blurred wallpaper + translucent chrome.
+# Optional SwayFX-only upgrade (do NOT enable on vanilla sway, it will error):
+#   corner_radius 12
+#   blur enable / blur_passes 2 / blur_radius 5
+#   layer_effects "waybar" blur enable; corner_radius 0
+# Child safety: no exit binding, no reload binding, no TTY-switch hints.
+# Leaving the session is a parent action (SSH / physical parent account).
+
+set $mod Mod4
+set $term foot
+set $menu fuzzel
+set $lock swaylock -f
+
+# --- Appearance (tokens: research/design-tokens.md) ---
+font pango:Inter Medium 11
+default_border pixel 2
+default_floating_border pixel 2
+hide_edge_borders smart
+gaps inner 8
+gaps outer 4
+smart_gaps on
+smart_borders on
+focus_follows_mouse no
+mouse_warping none
+titlebar_padding 10 6
+titlebar_border_thickness 0
+
+#            border    backgr.   text      indicator child_border
+client.focused          #007AFF #FFFFFF #1D1D1F #007AFF #007AFF
+client.focused_inactive #E5E5EA #F2F2F7 #48484A #E5E5EA #E5E5EA
+client.unfocused        #E5E5EA #F2F2F7 #48484A #E5E5EA #E5E5EA
+client.urgent           #FF3B30 #FFFFFF #1D1D1F #FF3B30 #FF3B30
+client.background       #F2F2F7
+
+# --- Workspaces: four friendly places, nothing else to get lost in ---
+set $ws1 1 Home
+set $ws2 2 Learn
+set $ws3 3 Create
+set $ws4 4 Watch
+workspace $ws1
+
+# --- Output / input ---
+output * bg ~/.config/feather/wallpaper.jpg fill
+# output eDP-1 scale 1   # uncomment/tune per panel; 1 = sharpest + cheapest
+input type:touchpad {
+    tap enabled
+    natural_scroll enabled
+    dwt enabled
+    middle_emulation enabled
+}
+input type:keyboard {
+    repeat_delay 300
+    repeat_rate 30
+}
+seat seat0 hide_cursor 8000
+
+# --- Autostart (exec, not exec_always: reload must not duplicate) ---
+exec waybar
+exec mako
+# Lock after 5 min idle, screen off after 10, always lock before sleep.
+# swayidle has no systemd dependency; loginctl calls are intentionally absent.
+exec swayidle -w \
+    timeout 300 "$lock" \
+    timeout 600 'swaymsg "output * dpms off"' \
+    resume 'swaymsg "output * dpms on"' \
+    before-sleep "$lock"
+
+# --- Curated keybindings ---
+bindsym $mod+space exec $menu
+bindsym $mod+Return exec $term
+bindsym $mod+l exec $lock
+bindsym $mod+q kill
+bindsym $mod+f fullscreen toggle
+bindsym $mod+Shift+space floating toggle
+bindsym $mod+Tab workspace next
+bindsym $mod+Shift+Tab workspace prev
+
+bindsym $mod+1 workspace $ws1
+bindsym $mod+2 workspace $ws2
+bindsym $mod+3 workspace $ws3
+bindsym $mod+4 workspace $ws4
+bindsym $mod+Shift+1 move container to workspace $ws1
+bindsym $mod+Shift+2 move container to workspace $ws2
+bindsym $mod+Shift+3 move container to workspace $ws3
+bindsym $mod+Shift+4 move container to workspace $ws4
+
+bindsym $mod+Left focus left
+bindsym $mod+Down focus down
+bindsym $mod+Up focus up
+bindsym $mod+Right focus right
+bindsym $mod+Shift+Left move left
+bindsym $mod+Shift+Down move down
+bindsym $mod+Shift+Up move up
+bindsym $mod+Shift+Right move right
+bindsym $mod+h splith
+bindsym $mod+v splitv
+bindsym $mod+s layout stacking
+bindsym $mod+w layout tabbed
+bindsym $mod+e layout toggle split
+
+# Resize mode (parent/older-child convenience, Esc/Return leaves it)
+mode "resize" {
+    bindsym Left resize shrink width 24px
+    bindsym Down resize grow height 24px
+    bindsym Up resize shrink height 24px
+    bindsym Right resize grow width 24px
+    bindsym Return mode default
+    bindsym Escape mode default
+}
+bindsym $mod+r mode "resize"
+
+# --- Media / hardware keys ---
+bindsym --locked XF86AudioRaiseVolume exec wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%+
+bindsym --locked XF86AudioLowerVolume exec wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-
+bindsym --locked XF86AudioMute exec wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle
+bindsym --locked XF86AudioMicMute exec wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle
+bindsym --locked XF86MonBrightnessUp exec brightnessctl set 5%+
+bindsym --locked XF86MonBrightnessDown exec brightnessctl set 5%-
+bindsym --locked XF86AudioPlay exec playerctl play-pause
+bindsym --locked XF86AudioNext exec playerctl next
+bindsym --locked XF86AudioPrev exec playerctl previous
+
+# --- Screenshots to ~/Pictures (grim; slurp for region) ---
+bindsym Print exec sh -c 'mkdir -p ~/Pictures && grim ~/Pictures/feather-$(date +%Y%m%d-%H%M%S).png'
+bindsym Shift+Print exec sh -c 'mkdir -p ~/Pictures && grim -g "$(slurp)" ~/Pictures/feather-$(date +%Y%m%d-%H%M%S).png'
+
+# --- Floating helpers stay centred and modest ---
+for_window [app_id="pavucontrol"] floating enable, resize set 720 480, move position center
+for_window [app_id="nm-connection-editor"] floating enable, move position center
+for_window [title="Open File"] floating enable, move position center
+for_window [title="Save File"] floating enable, move position center
+for_window [window_role="pop-up"] floating enable
+for_window [window_role="dialog"] floating enable
+
+# XWayland kept for legacy apps; disable if the allowlist is Wayland-only
+# (saves RAM and removes a whole class of escape hatches).
+# xwayland disable

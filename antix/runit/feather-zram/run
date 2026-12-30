@@ -1,0 +1,18 @@
+#!/bin/sh
+# Feather zram (runit): 2GB zstd compressed swap, no HDD swap partition.
+# runit supervises long-running processes; this sets zram up once, then
+# sleeps. `sv down feather-zram` runs ./finish to swapoff.
+exec 2>&1
+if ! grep -q '^/dev/zram' /proc/swaps; then
+  modprobe zram num_devices=1 2>/dev/null || true
+  if [ -e /sys/block/zram0/disksize ]; then
+    echo zstd > /sys/block/zram0/comp_algorithm 2>/dev/null || true
+    echo 2G > /sys/block/zram0/disksize
+    mkswap /dev/zram0 >/dev/null
+    swapon -p 100 /dev/zram0
+    echo "feather-zram: 2G zstd swap on"
+  else
+    echo "feather-zram: no /sys/block/zram0 (kernel module missing?)"
+  fi
+fi
+exec sleep infinity

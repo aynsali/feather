@@ -1,0 +1,3772 @@
+{
+  "meta": {
+    "title": "Feather Learn Roadmap — NCTB Class 9-10 (SSC)",
+    "group": "science",
+    "edition_note": "Academic year 2027 requested. As of 30 Dec 2026 NCTB had not published a separate 2027 catalogue on nctb.gov.bd (shikkhaweb/aski carry 2026 files); nctbbook.bd claims 2027 TOCs, used here and flagged where unverified. Verify against the printed book contents page before locking points.",
+    "points_system": {
+      "chapter_points": "per chapter value in chapters[] = lesson complete 50% + quiz pass 25% + class notes 12.5% + revision 12.5% (rounded in app)",
+      "boss_test_points": 100,
+      "daily_quest": "1 chapter lesson + 1 quiz + 10 min revision = 30 bonus points, streak flame",
+      "spend": "Misc videos/games unlock with points (existing Feather economy)"
+    },
+    "sources": [
+      "https://nctbbook.bd/class-9-book/",
+      "https://www.shikkhaweb.com/en/book/class-9-10/2027",
+      "https://aski.study/class-10",
+      "https://www.shikkhaweb.com/en/ssc/2027/syllabus",
+      "https://nctb.gov.bd/pages/static-pages/695b99afc4774958d7b70612"
+    ]
+  },
+  "groups": {
+    "compulsory": {
+      "label": "Compulsory (all groups; pick ONE religion book)",
+      "subjects": [
+        {
+          "id": "bangla-sahitya",
+          "name_bn": "বাংলা সাহিত্য",
+          "name_en": "Bangla Literature (Bangla 1st Paper)",
+          "verified": true,
+          "note": "Book 2026: 25 prose+28 poems; 2027 adds prose #22 (54 total). SSC 2027 exam syllabus prescribes only 15 prose+15 poems — Learn roadmap includes whole book, boss test = prescribed 15+15.",
+          "sources": [
+            "https://nctbbook.bd/book/class-9-10-bangla-sahity/",
+            "https://rehmanahmad.com/textbooks/bangladesh/class-9/bangla-sahitya/"
+          ],
+          "chapters": [
+            {
+              "n": 1,
+              "title_bn": "গদ্য: প্রত্যুপকার",
+              "title_en": "Prose: প্রত্যুপকার",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 2,
+              "title_bn": "গদ্য: ফুলের বিবাহ",
+              "title_en": "Prose: ফুলের বিবাহ",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 3,
+              "title_bn": "গদ্য: সুভা",
+              "title_en": "Prose: সুভা",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 4,
+              "title_bn": "গদ্য: লাইব্রেরি",
+              "title_en": "Prose: লাইব্রেরি",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 5,
+              "title_bn": "গদ্য: বই পড়া",
+              "title_en": "Prose: বই পড়া",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 6,
+              "title_bn": "গদ্য: অভাগীর স্বর্গ",
+              "title_en": "Prose: অভাগীর স্বর্গ",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 7,
+              "title_bn": "গদ্য: নিরীহ বাঙালি",
+              "title_en": "Prose: নিরীহ বাঙালি",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 8,
+              "title_bn": "গদ্য: পল্লিসাহিত্য",
+              "title_en": "Prose: পল্লিসাহিত্য",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 9,
+              "title_bn": "গদ্য: উদ্যম ও পরিশ্রম",
+              "title_en": "Prose: উদ্যম ও পরিশ্রম",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 10,
+              "title_bn": "গদ্য: জীবনে শিল্পের স্থান",
+              "title_en": "Prose: জীবনে শিল্পের স্থান",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 11,
+              "title_bn": "গদ্য: আম-আঁটির ভেঁপু",
+              "title_en": "Prose: আম-আঁটির ভেঁপু",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 12,
+              "title_bn": "গদ্য: মানুষ মুহম্মদ (স.)",
+              "title_en": "Prose: মানুষ মুহম্মদ (স.)",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 13,
+              "title_bn": "গদ্য: উপেক্ষিত শক্তির উদ্বোধন",
+              "title_en": "Prose: উপেক্ষিত শক্তির উদ্বোধন",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 14,
+              "title_bn": "গদ্য: নিমগাছ",
+              "title_en": "Prose: নিমগাছ",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 15,
+              "title_bn": "গদ্য: শিক্ষা ও মনুষ্যত্ব",
+              "title_en": "Prose: শিক্ষা ও মনুষ্যত্ব",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 16,
+              "title_bn": "গদ্য: প্রবাস বন্ধু",
+              "title_en": "Prose: প্রবাস বন্ধু",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 17,
+              "title_bn": "গদ্য: মমতাদি",
+              "title_en": "Prose: মমতাদি",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 18,
+              "title_bn": "গদ্য: বনমানুষ",
+              "title_en": "Prose: বনমানুষ",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 19,
+              "title_bn": "গদ্য: একাত্তরের দিনগুলি",
+              "title_en": "Prose: একাত্তরের দিনগুলি",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 20,
+              "title_bn": "গদ্য: স্বাধীনতা আমার স্বাধীনতা",
+              "title_en": "Prose: স্বাধীনতা আমার স্বাধীনতা",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 21,
+              "title_bn": "গদ্য: একুশের গল্প",
+              "title_en": "Prose: একুশের গল্প",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 22,
+              "title_bn": "গদ্য: স্বাধীনতা যুদ্ধের স্মৃতি (2027 addition, spelling unverified)",
+              "title_en": "Prose: স্বাধীনতা যুদ্ধের স্মৃতি (2027 addition, spelling unverified)",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 23,
+              "title_bn": "গদ্য: আমাদের সংস্কৃতি",
+              "title_en": "Prose: আমাদের সংস্কৃতি",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 24,
+              "title_bn": "গদ্য: সাহিত্যের রূপ ও রীতি",
+              "title_en": "Prose: সাহিত্যের রূপ ও রীতি",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 25,
+              "title_bn": "গদ্য: বাঙলা শব্দ",
+              "title_en": "Prose: বাঙলা শব্দ",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 26,
+              "title_bn": "গদ্য: আমাদের নতুন গৌরবগাথা",
+              "title_en": "Prose: আমাদের নতুন গৌরবগাথা",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 27,
+              "title_bn": "কবিতা: বন্দনা",
+              "title_en": "Poem: বন্দনা",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 28,
+              "title_bn": "কবিতা: হামদ্",
+              "title_en": "Poem: হামদ্",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 29,
+              "title_bn": "কবিতা: বঙ্গবাণী",
+              "title_en": "Poem: বঙ্গবাণী",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 30,
+              "title_bn": "কবিতা: কপোতাক্ষ নদ",
+              "title_en": "Poem: কপোতাক্ষ নদ",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 31,
+              "title_bn": "কবিতা: জীবন-সঙ্গীত",
+              "title_en": "Poem: জীবন-সঙ্গীত",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 32,
+              "title_bn": "কবিতা: প্রাণ",
+              "title_en": "Poem: প্রাণ",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 33,
+              "title_bn": "কবিতা: জুতা-আবিষ্কার",
+              "title_en": "Poem: জুতা-আবিষ্কার",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 34,
+              "title_bn": "কবিতা: অন্ধবধূ",
+              "title_en": "Poem: অন্ধবধূ",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 35,
+              "title_bn": "কবিতা: ঝরনার গান",
+              "title_en": "Poem: ঝরনার গান",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 36,
+              "title_bn": "কবিতা: ছায়াবাজি",
+              "title_en": "Poem: ছায়াবাজি",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 37,
+              "title_bn": "কবিতা: জীবন বিনিময়",
+              "title_en": "Poem: জীবন বিনিময়",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 38,
+              "title_bn": "কবিতা: মানুষ",
+              "title_en": "Poem: মানুষ",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 39,
+              "title_bn": "কবিতা: উমর ফারুক",
+              "title_en": "Poem: উমর ফারুক",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 40,
+              "title_bn": "কবিতা: সেইদিন এই মাঠ",
+              "title_en": "Poem: সেইদিন এই মাঠ",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 41,
+              "title_bn": "কবিতা: যাব আমি তোমার দেশে",
+              "title_en": "Poem: যাব আমি তোমার দেশে",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 42,
+              "title_bn": "কবিতা: একটি কাফি",
+              "title_en": "Poem: একটি কাফি",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 43,
+              "title_bn": "কবিতা: আমার দেশ",
+              "title_en": "Poem: আমার দেশ",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 44,
+              "title_bn": "কবিতা: আমি কোনো আগন্তুক নই",
+              "title_en": "Poem: আমি কোনো আগন্তুক নই",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 45,
+              "title_bn": "কবিতা: বৃষ্টি",
+              "title_en": "Poem: বৃষ্টি",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 46,
+              "title_bn": "কবিতা: মে-দিনের কবিতা",
+              "title_en": "Poem: মে-দিনের কবিতা",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 47,
+              "title_bn": "কবিতা: আশা",
+              "title_en": "Poem: আশা",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 48,
+              "title_bn": "কবিতা: পোস্টার",
+              "title_en": "Poem: পোস্টার",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 49,
+              "title_bn": "কবিতা: রানার",
+              "title_en": "Poem: রানার",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 50,
+              "title_bn": "কবিতা: তোমাকে পাওয়ার জন্যে, হে স্বাধীনতা",
+              "title_en": "Poem: তোমাকে পাওয়ার জন্যে, হে স্বাধীনতা",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 51,
+              "title_bn": "কবিতা: অবাক সূর্যোদয়",
+              "title_en": "Poem: অবাক সূর্যোদয়",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 52,
+              "title_bn": "কবিতা: বোশেখ",
+              "title_en": "Poem: বোশেখ",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 53,
+              "title_bn": "কবিতা: চুনিয়া আমার আর্কেডিয়া",
+              "title_en": "Poem: চুনিয়া আমার আর্কেডিয়া",
+              "points": 20,
+              "type": "lesson"
+            },
+            {
+              "n": 54,
+              "title_bn": "কবিতা: মিছিল",
+              "title_en": "Poem: মিছিল",
+              "points": 20,
+              "type": "lesson"
+            }
+          ],
+          "chapter_count": 54,
+          "chapter_points": 1080,
+          "boss_test_points": 100,
+          "total_points": 1180
+        },
+        {
+          "id": "bangla-sohopath",
+          "name_bn": "বাংলা সহপাঠ",
+          "name_en": "Bangla Supplementary Reader",
+          "verified": true,
+          "note": "",
+          "sources": [
+            "https://rehmanahmad.com/textbooks/bangladesh/class-9/bangla-sahopath/"
+          ],
+          "chapters": [
+            {
+              "n": 1,
+              "title_bn": "উপন্যাস: ১৯৭১ — হুমায়ূন আহমেদ",
+              "title_en": "Novel: 1971 — Humayun Ahmed",
+              "points": 60,
+              "type": "lesson"
+            },
+            {
+              "n": 2,
+              "title_bn": "নাটক: বহিপীর — সৈয়দ ওয়ালীউল্লাহ",
+              "title_en": "Play: Bohipir — Syed Waliullah",
+              "points": 60,
+              "type": "lesson"
+            }
+          ],
+          "chapter_count": 2,
+          "chapter_points": 120,
+          "boss_test_points": 100,
+          "total_points": 220
+        },
+        {
+          "id": "bangla-grammar",
+          "name_bn": "বাংলা ভাষার ব্যাকরণ ও নির্মিতি",
+          "name_en": "Bangla Grammar and Composition (Bangla 2nd Paper)",
+          "verified": true,
+          "note": "49 sections. English titles are literal glosses where not official.",
+          "sources": [
+            "https://rehmanahmad.com/textbooks/bangladesh/class-9/bangla-bhashar-byakaran-o-nirmiti/"
+          ],
+          "chapters": [
+            {
+              "n": 1,
+              "title_bn": "ভাষা ও বাংলা ভাষা",
+              "title_en": "ভাষা ও বাংলা ভাষা",
+              "points": 15,
+              "type": "lesson"
+            },
+            {
+              "n": 2,
+              "title_bn": "বাংলা ব্যাকরণ",
+              "title_en": "বাংলা ব্যাকরণ",
+              "points": 15,
+              "type": "lesson"
+            },
+            {
+              "n": 3,
+              "title_bn": "বাংলা ভাষার রীতি ও বিভাজন",
+              "title_en": "বাংলা ভাষার রীতি ও বিভাজন",
+              "points": 15,
+              "type": "lesson"
+            },
+            {
+              "n": 4,
+              "title_bn": "বাগ্‌যন্ত্র",
+              "title_en": "বাগ্‌যন্ত্র",
+              "points": 15,
+              "type": "lesson"
+            },
+            {
+              "n": 5,
+              "title_bn": "ধ্বনি ও বর্ণ",
+              "title_en": "ধ্বনি ও বর্ণ",
+              "points": 15,
+              "type": "lesson"
+            },
+            {
+              "n": 6,
+              "title_bn": "স্বরধ্বনি",
+              "title_en": "স্বরধ্বনি",
+              "points": 15,
+              "type": "lesson"
+            },
+            {
+              "n": 7,
+              "title_bn": "ব্যঞ্জনধ্বনি",
+              "title_en": "ব্যঞ্জনধ্বনি",
+              "points": 15,
+              "type": "lesson"
+            },
+            {
+              "n": 8,
+              "title_bn": "বর্ণের উচ্চারণ",
+              "title_en": "বর্ণের উচ্চারণ",
+              "points": 15,
+              "type": "lesson"
+            },
+            {
+              "n": 9,
+              "title_bn": "শব্দ ও পদের গঠন",
+              "title_en": "শব্দ ও পদের গঠন",
+              "points": 15,
+              "type": "lesson"
+            },
+            {
+              "n": 10,
+              "title_bn": "উপসর্গ দিয়ে শব্দ গঠন",
+              "title_en": "উপসর্গ দিয়ে শব্দ গঠন",
+              "points": 15,
+              "type": "lesson"
+            },
+            {
+              "n": 11,
+              "title_bn": "প্রত্যয় দিয়ে শব্দ গঠন",
+              "title_en": "প্রত্যয় দিয়ে শব্দ গঠন",
+              "points": 15,
+              "type": "lesson"
+            },
+            {
+              "n": 12,
+              "title_bn": "সমাস প্রক্রিয়ায় শব্দ গঠন",
+              "title_en": "সমাস প্রক্রিয়ায় শব্দ গঠন",
+              "points": 15,
+              "type": "lesson"
+            },
+            {
+              "n": 13,
+              "title_bn": "সন্ধি",
+              "title_en": "সন্ধি",
+              "points": 15,
+              "type": "lesson"
+            },
+            {
+              "n": 14,
+              "title_bn": "শব্দদ্বিত্ব",
+              "title_en": "শব্দদ্বিত্ব",
+              "points": 15,
+              "type": "lesson"
+            },
+            {
+              "n": 15,
+              "title_bn": "নরবাচক ও নারীবাচক শব্দ",
+              "title_en": "নরবাচক ও নারীবাচক শব্দ",
+              "points": 15,
+              "type": "lesson"
+            },
+            {
+              "n": 16,
+              "title_bn": "সংখ্যাবাচক শব্দ",
+              "title_en": "সংখ্যাবাচক শব্দ",
+              "points": 15,
+              "type": "lesson"
+            },
+            {
+              "n": 17,
+              "title_bn": "শব্দের শ্রেণিবিভাগ",
+              "title_en": "শব্দের শ্রেণিবিভাগ",
+              "points": 15,
+              "type": "lesson"
+            },
+            {
+              "n": 18,
+              "title_bn": "বিশেষ্য",
+              "title_en": "বিশেষ্য",
+              "points": 15,
+              "type": "lesson"
+            },
+            {
+              "n": 19,
+              "title_bn": "সর্বনাম",
+              "title_en": "সর্বনাম",
+              "points": 15,
+              "type": "lesson"
+            },
+            {
+              "n": 20,
+              "title_bn": "বিশেষণ",
+              "title_en": "বিশেষণ",
+              "points": 15,
+              "type": "lesson"
+            },
+            {
+              "n": 21,
+              "title_bn": "ক্রিয়া",
+              "title_en": "ক্রিয়া",
+              "points": 15,
+              "type": "lesson"
+            },
+            {
+              "n": 22,
+              "title_bn": "ক্রিয়াবিশেষণ",
+              "title_en": "ক্রিয়াবিশেষণ",
+              "points": 15,
+              "type": "lesson"
+            },
+            {
+              "n": 23,
+              "title_bn": "অনুসর্গ",
+              "title_en": "অনুসর্গ",
+              "points": 15,
+              "type": "lesson"
+            },
+            {
+              "n": 24,
+              "title_bn": "যোজক",
+              "title_en": "যোজক",
+              "points": 15,
+              "type": "lesson"
+            },
+            {
+              "n": 25,
+              "title_bn": "আবেগ",
+              "title_en": "আবেগ",
+              "points": 15,
+              "type": "lesson"
+            },
+            {
+              "n": 26,
+              "title_bn": "নির্দেশক",
+              "title_en": "নির্দেশক",
+              "points": 15,
+              "type": "lesson"
+            },
+            {
+              "n": 27,
+              "title_bn": "বচন",
+              "title_en": "বচন",
+              "points": 15,
+              "type": "lesson"
+            },
+            {
+              "n": 28,
+              "title_bn": "বিভক্তি",
+              "title_en": "বিভক্তি",
+              "points": 15,
+              "type": "lesson"
+            },
+            {
+              "n": 29,
+              "title_bn": "ক্রিয়াবিভক্তি",
+              "title_en": "ক্রিয়াবিভক্তি",
+              "points": 15,
+              "type": "lesson"
+            },
+            {
+              "n": 30,
+              "title_bn": "ক্রিয়ার কাল",
+              "title_en": "ক্রিয়ার কাল",
+              "points": 15,
+              "type": "lesson"
+            },
+            {
+              "n": 31,
+              "title_bn": "বাক্যের অংশ ও শ্রেণিবিভাগ",
+              "title_en": "বাক্যের অংশ ও শ্রেণিবিভাগ",
+              "points": 15,
+              "type": "lesson"
+            },
+            {
+              "n": 32,
+              "title_bn": "বাক্যের বর্গ",
+              "title_en": "বাক্যের বর্গ",
+              "points": 15,
+              "type": "lesson"
+            },
+            {
+              "n": 33,
+              "title_bn": "উদ্দেশ্য ও বিধেয়",
+              "title_en": "উদ্দেশ্য ও বিধেয়",
+              "points": 15,
+              "type": "lesson"
+            },
+            {
+              "n": 34,
+              "title_bn": "সরল, জটিল ও যৌগিক বাক্য",
+              "title_en": "সরল, জটিল ও যৌগিক বাক্য",
+              "points": 15,
+              "type": "lesson"
+            },
+            {
+              "n": 35,
+              "title_bn": "কারক",
+              "title_en": "কারক",
+              "points": 15,
+              "type": "lesson"
+            },
+            {
+              "n": 36,
+              "title_bn": "বাচ্য",
+              "title_en": "বাচ্য",
+              "points": 15,
+              "type": "lesson"
+            },
+            {
+              "n": 37,
+              "title_bn": "উক্তি",
+              "title_en": "উক্তি",
+              "points": 15,
+              "type": "lesson"
+            },
+            {
+              "n": 38,
+              "title_bn": "যতিচিহ্ন",
+              "title_en": "যতিচিহ্ন",
+              "points": 15,
+              "type": "lesson"
+            },
+            {
+              "n": 39,
+              "title_bn": "বাগর্থ",
+              "title_en": "বাগর্থ",
+              "points": 15,
+              "type": "lesson"
+            },
+            {
+              "n": 40,
+              "title_bn": "বাগ্‌ধারা",
+              "title_en": "বাগ্‌ধারা",
+              "points": 15,
+              "type": "lesson"
+            },
+            {
+              "n": 41,
+              "title_bn": "প্রতিশব্দ",
+              "title_en": "প্রতিশব্দ",
+              "points": 15,
+              "type": "lesson"
+            },
+            {
+              "n": 42,
+              "title_bn": "বিপরীত শব্দ",
+              "title_en": "বিপরীত শব্দ",
+              "points": 15,
+              "type": "lesson"
+            },
+            {
+              "n": 43,
+              "title_bn": "শব্দজোড়",
+              "title_en": "শব্দজোড়",
+              "points": 15,
+              "type": "lesson"
+            },
+            {
+              "n": 44,
+              "title_bn": "অনুচ্ছেদ",
+              "title_en": "অনুচ্ছেদ",
+              "points": 15,
+              "type": "lesson"
+            },
+            {
+              "n": 45,
+              "title_bn": "সারাংশ ও সারমর্ম",
+              "title_en": "সারাংশ ও সারমর্ম",
+              "points": 15,
+              "type": "lesson"
+            },
+            {
+              "n": 46,
+              "title_bn": "ভাব-সম্প্রসারণ",
+              "title_en": "ভাব-সম্প্রসারণ",
+              "points": 15,
+              "type": "lesson"
+            },
+            {
+              "n": 47,
+              "title_bn": "চিঠিপত্র",
+              "title_en": "চিঠিপত্র",
+              "points": 15,
+              "type": "lesson"
+            },
+            {
+              "n": 48,
+              "title_bn": "সংবাদ প্রতিবেদন",
+              "title_en": "সংবাদ প্রতিবেদন",
+              "points": 15,
+              "type": "lesson"
+            },
+            {
+              "n": 49,
+              "title_bn": "প্রবন্ধ",
+              "title_en": "প্রবন্ধ",
+              "points": 15,
+              "type": "lesson"
+            }
+          ],
+          "chapter_count": 49,
+          "chapter_points": 735,
+          "boss_test_points": 100,
+          "total_points": 835
+        },
+        {
+          "id": "english-for-today",
+          "name_bn": "English for Today",
+          "name_en": "English for Today (English 1st Paper)",
+          "verified": true,
+          "note": "",
+          "sources": [
+            "https://nctbbook.bd/book/class-9-10-english-for-today/"
+          ],
+          "chapters": [
+            {
+              "n": 1,
+              "title_bn": "Sense of Self",
+              "title_en": "Sense of Self",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 2,
+              "title_bn": "Climate Change",
+              "title_en": "Climate Change",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 3,
+              "title_bn": "Pastimes",
+              "title_en": "Pastimes",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 4,
+              "title_bn": "Events and Festivals",
+              "title_en": "Events and Festivals",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 5,
+              "title_bn": "Problems Around Us",
+              "title_en": "Problems Around Us",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 6,
+              "title_bn": "Our Neighbours",
+              "title_en": "Our Neighbours",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 7,
+              "title_bn": "People Who Stand Out",
+              "title_en": "People Who Stand Out",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 8,
+              "title_bn": "World Heritage",
+              "title_en": "World Heritage",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 9,
+              "title_bn": "Unconventional Jobs",
+              "title_en": "Unconventional Jobs",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 10,
+              "title_bn": "Dreams",
+              "title_en": "Dreams",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 11,
+              "title_bn": "Reading from English Literature",
+              "title_en": "Reading from English Literature",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 12,
+              "title_bn": "Roots",
+              "title_en": "Roots",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 13,
+              "title_bn": "Loneliness",
+              "title_en": "Loneliness",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 14,
+              "title_bn": "Renewable Energy",
+              "title_en": "Renewable Energy",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 15,
+              "title_bn": "Media and Modes of E-communication",
+              "title_en": "Media and Modes of E-communication",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 16,
+              "title_bn": "Graffiti",
+              "title_en": "Graffiti",
+              "points": 30,
+              "type": "lesson"
+            }
+          ],
+          "chapter_count": 16,
+          "chapter_points": 480,
+          "boss_test_points": 100,
+          "total_points": 580
+        },
+        {
+          "id": "english-grammar",
+          "name_bn": "English Grammar and Composition",
+          "name_en": "English Grammar and Composition (English 2nd Paper)",
+          "verified": true,
+          "note": "",
+          "sources": [
+            "https://rehmanahmad.com/textbooks/bangladesh/class-9/english-grammar-and-composition/"
+          ],
+          "chapters": [
+            {
+              "n": 1,
+              "title_bn": "The Noun",
+              "title_en": "The Noun",
+              "points": 25,
+              "type": "lesson"
+            },
+            {
+              "n": 2,
+              "title_bn": "Pronouns and Possessives",
+              "title_en": "Pronouns and Possessives",
+              "points": 25,
+              "type": "lesson"
+            },
+            {
+              "n": 3,
+              "title_bn": "Adjectives",
+              "title_en": "Adjectives",
+              "points": 25,
+              "type": "lesson"
+            },
+            {
+              "n": 4,
+              "title_bn": "Verbs and Tenses",
+              "title_en": "Verbs and Tenses",
+              "points": 25,
+              "type": "lesson"
+            },
+            {
+              "n": 5,
+              "title_bn": "Verbs: Modals",
+              "title_en": "Verbs: Modals",
+              "points": 25,
+              "type": "lesson"
+            },
+            {
+              "n": 6,
+              "title_bn": "Kinds of Verbs",
+              "title_en": "Kinds of Verbs",
+              "points": 25,
+              "type": "lesson"
+            },
+            {
+              "n": 7,
+              "title_bn": "The Adverb",
+              "title_en": "The Adverb",
+              "points": 25,
+              "type": "lesson"
+            },
+            {
+              "n": 8,
+              "title_bn": "The Preposition",
+              "title_en": "The Preposition",
+              "points": 25,
+              "type": "lesson"
+            },
+            {
+              "n": 9,
+              "title_bn": "Sentences",
+              "title_en": "Sentences",
+              "points": 25,
+              "type": "lesson"
+            },
+            {
+              "n": 10,
+              "title_bn": "Introductory 'it' & 'there'",
+              "title_en": "Introductory 'it' & 'there'",
+              "points": 25,
+              "type": "lesson"
+            },
+            {
+              "n": 11,
+              "title_bn": "Conditionals",
+              "title_en": "Conditionals",
+              "points": 25,
+              "type": "lesson"
+            },
+            {
+              "n": 12,
+              "title_bn": "The Passive",
+              "title_en": "The Passive",
+              "points": 25,
+              "type": "lesson"
+            },
+            {
+              "n": 13,
+              "title_bn": "Speech",
+              "title_en": "Speech",
+              "points": 25,
+              "type": "lesson"
+            },
+            {
+              "n": 14,
+              "title_bn": "Letters",
+              "title_en": "Letters",
+              "points": 25,
+              "type": "lesson"
+            },
+            {
+              "n": 15,
+              "title_bn": "CV & Cover Letter",
+              "title_en": "CV & Cover Letter",
+              "points": 25,
+              "type": "lesson"
+            },
+            {
+              "n": 16,
+              "title_bn": "E-mails",
+              "title_en": "E-mails",
+              "points": 25,
+              "type": "lesson"
+            },
+            {
+              "n": 17,
+              "title_bn": "Short Composition: Paragraphs",
+              "title_en": "Short Composition: Paragraphs",
+              "points": 25,
+              "type": "lesson"
+            },
+            {
+              "n": 18,
+              "title_bn": "Short Composition",
+              "title_en": "Short Composition",
+              "points": 25,
+              "type": "lesson"
+            },
+            {
+              "n": 19,
+              "title_bn": "Completing Stories",
+              "title_en": "Completing Stories",
+              "points": 25,
+              "type": "lesson"
+            },
+            {
+              "n": 20,
+              "title_bn": "Writing Summaries",
+              "title_en": "Writing Summaries",
+              "points": 25,
+              "type": "lesson"
+            },
+            {
+              "n": 21,
+              "title_bn": "Describing Graphs and Charts",
+              "title_en": "Describing Graphs and Charts",
+              "points": 25,
+              "type": "lesson"
+            }
+          ],
+          "chapter_count": 21,
+          "chapter_points": 525,
+          "boss_test_points": 100,
+          "total_points": 625
+        },
+        {
+          "id": "mathematics",
+          "name_bn": "গণিত",
+          "name_en": "Mathematics",
+          "verified": true,
+          "note": "",
+          "sources": [
+            "https://rehmanahmad.com/textbooks/bangladesh/class-9/mathematics/"
+          ],
+          "chapters": [
+            {
+              "n": 1,
+              "title_bn": "বাস্তব সংখ্যা",
+              "title_en": "Real Numbers",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 2,
+              "title_bn": "সেট ও ফাংশন",
+              "title_en": "Sets and Functions",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 3,
+              "title_bn": "বীজগাণিতিক রাশি",
+              "title_en": "Algebraic Expressions",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 4,
+              "title_bn": "সূচক ও লগারিদম",
+              "title_en": "Exponents and Logarithms",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 5,
+              "title_bn": "এক চলকবিশিষ্ট সমীকরণ",
+              "title_en": "Equations in One Variable",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 6,
+              "title_bn": "রেখা, কোণ ও ত্রিভুজ",
+              "title_en": "Lines, Angles and Triangles",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 7,
+              "title_bn": "ব্যবহারিক জ্যামিতি",
+              "title_en": "Practical Geometry",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 8,
+              "title_bn": "বৃত্ত",
+              "title_en": "Circle",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 9,
+              "title_bn": "ত্রিকোণমিতিক অনুপাত",
+              "title_en": "Trigonometric Ratio",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 10,
+              "title_bn": "দূরত্ব ও উচ্চতা",
+              "title_en": "Distance and Elevation",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 11,
+              "title_bn": "বীজগাণিতিক অনুপাত ও সমানুপাত",
+              "title_en": "Algebraic Ratio and Proportion",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 12,
+              "title_bn": "দুই চলকবিশিষ্ট সরল সহসমীকরণ",
+              "title_en": "Simple Simultaneous Equations in Two Variables",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 13,
+              "title_bn": "সসীম ধারা",
+              "title_en": "Finite Series",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 14,
+              "title_bn": "অনুপাত, সদৃশতা ও প্রতিসমতা",
+              "title_en": "Ratio, Similarity and Symmetry",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 15,
+              "title_bn": "ক্ষেত্রফল সম্পর্কিত উপপাদ্য ও সম্পাদ্য",
+              "title_en": "Area Related Theorems and Constructions",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 16,
+              "title_bn": "পরিমিতি",
+              "title_en": "Mensuration",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 17,
+              "title_bn": "পরিসংখ্যান",
+              "title_en": "Statistics",
+              "points": 50,
+              "type": "lesson"
+            }
+          ],
+          "chapter_count": 17,
+          "chapter_points": 850,
+          "boss_test_points": 100,
+          "total_points": 950
+        },
+        {
+          "id": "ict",
+          "name_bn": "তথ্য ও যোগাযোগ প্রযুক্তি",
+          "name_en": "Information and Communication Technology",
+          "verified": true,
+          "note": "2026 titles; older mirrors show pre-2026 titles for ch 2/3/6 — not used.",
+          "sources": [
+            "https://rehmanahmad.com/textbooks/bangladesh/class-9/information-and-communication-technology/"
+          ],
+          "chapters": [
+            {
+              "n": 1,
+              "title_bn": "তথ্য ও যোগাযোগ প্রযুক্তি ও আমাদের বাংলাদেশ",
+              "title_en": "ICT and Our Bangladesh",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 2,
+              "title_bn": "কম্পিউটার রক্ষণাবেক্ষণ ও সাইবার নিরাপত্তা",
+              "title_en": "Computer Maintenance and Cyber Security",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 3,
+              "title_bn": "ইন্টারনেট ও ওয়েব পরিচিতি",
+              "title_en": "Internet and Introduction to Web",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 4,
+              "title_bn": "আমার লেখালেখি ও হিসাব",
+              "title_en": "My Writings and Accounts",
+              "points": 40,
+              "type": "practical"
+            },
+            {
+              "n": 5,
+              "title_bn": "মাল্টিমিডিয়া ও গ্রাফিক্স",
+              "title_en": "Multimedia and Graphics",
+              "points": 40,
+              "type": "practical"
+            },
+            {
+              "n": 6,
+              "title_bn": "প্রোগ্রামিংয়ের মাধ্যমে সমস্যার সমাধান",
+              "title_en": "Problem Solving through Programming",
+              "points": 40,
+              "type": "practical"
+            }
+          ],
+          "chapter_count": 6,
+          "chapter_points": 240,
+          "boss_test_points": 100,
+          "total_points": 340
+        },
+        {
+          "id": "islamic-studies",
+          "name_bn": "ইসলাম শিক্ষা",
+          "name_en": "Islamic Studies",
+          "verified": true,
+          "note": "",
+          "sources": [
+            "https://rehmanahmad.com/textbooks/bangladesh/class-9/islam-shikkha/"
+          ],
+          "chapters": [
+            {
+              "n": 1,
+              "title_bn": "আকাইদ ও নৈতিক জীবন",
+              "title_en": "Aqaid and Moral Life",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 2,
+              "title_bn": "শরিয়তের উৎস",
+              "title_en": "Sources of Shariat",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 3,
+              "title_bn": "ইবাদত",
+              "title_en": "Ibadat",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 4,
+              "title_bn": "আখলাক",
+              "title_en": "Akhlaq",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 5,
+              "title_bn": "আদর্শ জীবনচরিত",
+              "title_en": "Model Lives",
+              "points": 40,
+              "type": "lesson"
+            }
+          ],
+          "chapter_count": 5,
+          "chapter_points": 200,
+          "boss_test_points": 100,
+          "total_points": 300
+        },
+        {
+          "id": "hindu-studies",
+          "name_bn": "হিন্দুধর্ম শিক্ষা",
+          "name_en": "Hindu Religion Studies",
+          "verified": true,
+          "note": "",
+          "sources": [
+            "https://rehmanahmad.com/textbooks/bangladesh/class-9/hindu-religion-studies/"
+          ],
+          "chapters": [
+            {
+              "n": 1,
+              "title_bn": "স্রষ্টা, সৃষ্টি ও তাঁর উপাসনা",
+              "title_en": "Creator, Creation and His Worship",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 2,
+              "title_bn": "হিন্দুধর্মের উদ্ভব ও ক্রমবিকাশ",
+              "title_en": "Origin and Evolution of Hinduism",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 3,
+              "title_bn": "হিন্দুধর্মের বৈশিষ্ট্য",
+              "title_en": "Characteristics of Hindu Religion",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 4,
+              "title_bn": "হিন্দুধর্মীয় আচার-অনুষ্ঠান",
+              "title_en": "Religious Customs and Ceremonies",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 5,
+              "title_bn": "হিন্দুধর্মে সংস্কার",
+              "title_en": "Rituals in Hindu Religion",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 6,
+              "title_bn": "দেব-দেবী ও পূজা",
+              "title_en": "Deities and Puja",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 7,
+              "title_bn": "যোগসাধনা",
+              "title_en": "Yogasadhana",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 8,
+              "title_bn": "ধর্মগ্রন্থে নৈতিক শিক্ষা",
+              "title_en": "Moral Education in Hindu Religious Book",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 9,
+              "title_bn": "ধর্মীয় উপাখ্যান ও নৈতিক শিক্ষা",
+              "title_en": "Religious Stories and Moral Education",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 10,
+              "title_bn": "ধর্মপথ ও আদর্শ জীবন",
+              "title_en": "The Ways of Religion and Ideal Life",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 11,
+              "title_bn": "অবতার ও আদর্শ জীবনচরিত",
+              "title_en": "Avatar and Stories of Ideal Characters",
+              "points": 40,
+              "type": "lesson"
+            }
+          ],
+          "chapter_count": 11,
+          "chapter_points": 440,
+          "boss_test_points": 100,
+          "total_points": 540
+        },
+        {
+          "id": "buddhist-studies",
+          "name_bn": "বৌদ্ধধর্ম শিক্ষা",
+          "name_en": "Buddhist Religion Studies",
+          "verified": true,
+          "note": "",
+          "sources": [
+            "https://rehmanahmad.com/textbooks/bangladesh/class-9/buddhist-religion-studies/"
+          ],
+          "chapters": [
+            {
+              "n": 1,
+              "title_bn": "গৌতম বুদ্ধের জীবন ও শিক্ষা",
+              "title_en": "Life and Education of Gautama Buddha",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 2,
+              "title_bn": "বুদ্ধ ও বোধিসত্ত্ব",
+              "title_en": "Buddha and Bodhisattva",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 3,
+              "title_bn": "ত্রিপিটক",
+              "title_en": "Tipitaka",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 4,
+              "title_bn": "সূত্র ও নীতিগাথা",
+              "title_en": "Sutta and Moral Verses",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 5,
+              "title_bn": "বৌদ্ধ কর্মবাদ",
+              "title_en": "Buddhist Kammavada",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 6,
+              "title_bn": "অট্ঠকথা",
+              "title_en": "Atthakatha",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 7,
+              "title_bn": "নির্বাণ",
+              "title_en": "Nibbana",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 8,
+              "title_bn": "সঙ্গীতি",
+              "title_en": "The Councils",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 9,
+              "title_bn": "জাতক",
+              "title_en": "Jataka",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 10,
+              "title_bn": "চরিতমালা",
+              "title_en": "Biographies",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 11,
+              "title_bn": "বৌদ্ধ ভিক্ষু ও গৃহীদের নিত্যকর্ম ও অনুশাসন",
+              "title_en": "Daily Activities and Duties of Bhikkhus and Devotees (old-edition English, unverified)",
+              "points": 40,
+              "type": "lesson"
+            }
+          ],
+          "chapter_count": 11,
+          "chapter_points": 440,
+          "boss_test_points": 100,
+          "total_points": 540
+        },
+        {
+          "id": "christian-studies",
+          "name_bn": "খ্রীষ্টধর্ম শিক্ষা",
+          "name_en": "Christian Religion Studies",
+          "verified": true,
+          "note": "",
+          "sources": [
+            "https://rehmanahmad.com/textbooks/bangladesh/class-9/christian-religion-studies/"
+          ],
+          "chapters": [
+            {
+              "n": 1,
+              "title_bn": "মুক্তির পথে আহ্বান",
+              "title_en": "Call to Freedom",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 2,
+              "title_bn": "স্বাধীনতা ও আমি",
+              "title_en": "Freedom and Me",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 3,
+              "title_bn": "আমার স্বাধীনতা ও সমাজ",
+              "title_en": "My Freedom and My Society",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 4,
+              "title_bn": "স্বাধীনতায় বেড়ে ওঠা",
+              "title_en": "Growing in Freedom",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 5,
+              "title_bn": "স্বাধীনতা ও বাধ্যতা",
+              "title_en": "Freedom and Obedience",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 6,
+              "title_bn": "বিশ্বস্ত বন্ধু",
+              "title_en": "Trusted Friend",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 7,
+              "title_bn": "পুরুষ ও নারী",
+              "title_en": "Man and Woman",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 8,
+              "title_bn": "স্বাধীনতা ও জীবনযাপন",
+              "title_en": "Freedom and Vocation",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 9,
+              "title_bn": "পিতার সম্মুখে",
+              "title_en": "In front of the Father",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 10,
+              "title_bn": "অসুস্থ বিশ্বের নিরাময়",
+              "title_en": "Healing the Sick World",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 11,
+              "title_bn": "বিবেকের নীরব কণ্ঠস্বর",
+              "title_en": "The Silent Voice of Conscience",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 12,
+              "title_bn": "হৃদয়ের তীব্র যন্ত্রণা",
+              "title_en": "Severe Pain of the Heart",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 13,
+              "title_bn": "সহিংসতা ও শান্তি",
+              "title_en": "Violence and Peace",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 14,
+              "title_bn": "পরিবর্তিত বিশ্ব চাই",
+              "title_en": "We Want a Changed World",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 15,
+              "title_bn": "আমাদের মুক্তির পথ",
+              "title_en": "Our Way of Freedom",
+              "points": 40,
+              "type": "lesson"
+            }
+          ],
+          "chapter_count": 15,
+          "chapter_points": 600,
+          "boss_test_points": 100,
+          "total_points": 700
+        },
+        {
+          "id": "career",
+          "name_bn": "ক্যারিয়ার শিক্ষা",
+          "name_en": "Career Education",
+          "verified": true,
+          "note": "School-marked, not in GPA.",
+          "sources": [
+            "https://rehmanahmad.com/textbooks/bangladesh/class-9/career-education/"
+          ],
+          "chapters": [
+            {
+              "n": 1,
+              "title_bn": "আমি ও আমার ক্যারিয়ার",
+              "title_en": "Me and My Career",
+              "points": 25,
+              "type": "lesson"
+            },
+            {
+              "n": 2,
+              "title_bn": "ক্যারিয়ার গঠন: গুণ ও দক্ষতা",
+              "title_en": "Career Building: Quality and Skills",
+              "points": 25,
+              "type": "lesson"
+            },
+            {
+              "n": 3,
+              "title_bn": "ক্যারিয়ার গঠনে সংযোগ স্থাপন ও আচরণ",
+              "title_en": "Developing Connectivity and Behaviour in Career Building",
+              "points": 25,
+              "type": "lesson"
+            },
+            {
+              "n": 4,
+              "title_bn": "আমি ও আমার কর্মক্ষেত্র",
+              "title_en": "Me and My Workplace",
+              "points": 25,
+              "type": "lesson"
+            }
+          ],
+          "chapter_count": 4,
+          "chapter_points": 100,
+          "boss_test_points": 100,
+          "total_points": 200
+        },
+        {
+          "id": "physical-education",
+          "name_bn": "শারীরিক শিক্ষা, স্বাস্থ্যবিজ্ঞান ও খেলাধুলা",
+          "name_en": "Physical Education, Health Science and Sports",
+          "verified": true,
+          "note": "School-marked, not in GPA.",
+          "sources": [],
+          "chapters": [
+            {
+              "n": 1,
+              "title_bn": "সুস্থজীবনের জন্য শারীরিক শিক্ষা",
+              "title_en": "Physical Education for Healthy Life",
+              "points": 25,
+              "type": "lesson"
+            },
+            {
+              "n": 2,
+              "title_bn": "শারীরিক সক্ষমতা",
+              "title_en": "Physical Fitness",
+              "points": 25,
+              "type": "lesson"
+            },
+            {
+              "n": 3,
+              "title_bn": "মানসিক স্বাস্থ্য ও অবসাদ",
+              "title_en": "Mental Health and Fatigue",
+              "points": 25,
+              "type": "lesson"
+            },
+            {
+              "n": 4,
+              "title_bn": "স্বাস্থ্যবিজ্ঞান ও স্বাস্থ্যসেবা",
+              "title_en": "Health Science and Health Service",
+              "points": 25,
+              "type": "lesson"
+            },
+            {
+              "n": 5,
+              "title_bn": "স্বাস্থ্যের জন্য পুষ্টি",
+              "title_en": "Nutrition for Health",
+              "points": 25,
+              "type": "lesson"
+            },
+            {
+              "n": 6,
+              "title_bn": "মাদকাসক্তি ও এইডস",
+              "title_en": "Drug Addiction and AIDS",
+              "points": 25,
+              "type": "lesson"
+            },
+            {
+              "n": 7,
+              "title_bn": "বয়ঃসন্ধিকাল ও প্রজনন স্বাস্থ্য",
+              "title_en": "Puberty & Reproductive Health",
+              "points": 25,
+              "type": "lesson"
+            },
+            {
+              "n": 8,
+              "title_bn": "দলগত খেলা",
+              "title_en": "Team Game",
+              "points": 25,
+              "type": "practical"
+            },
+            {
+              "n": 9,
+              "title_bn": "অ্যাথলেটিকস ও সাঁতার",
+              "title_en": "Athletics and Swimming",
+              "points": 25,
+              "type": "practical"
+            },
+            {
+              "n": 10,
+              "title_bn": "খেলাধুলার দুর্ঘটনা",
+              "title_en": "The Accidents during Games",
+              "points": 25,
+              "type": "lesson"
+            }
+          ],
+          "chapter_count": 10,
+          "chapter_points": 250,
+          "boss_test_points": 100,
+          "total_points": 350
+        }
+      ],
+      "totals": {
+        "subjects": 13,
+        "chapters": 221,
+        "points": 7360
+      }
+    },
+    "science": {
+      "label": "Science (MAIN roadmap group)",
+      "subjects": [
+        {
+          "id": "physics",
+          "name_bn": "পদার্থবিজ্ঞান",
+          "name_en": "Physics",
+          "verified": true,
+          "note": "13 chapters in 2026 book TOC (claimed 2027 by nctbbook). Older/SSC-2027-cohort book had 14, ending আধুনিক পদার্থবিজ্ঞান ও ইলেকট্রনিক্স + জীবন বাঁচাতে পদার্থবিজ্ঞান. Roadmap uses 13; add ch14 as bonus if school uses old book.",
+          "sources": [
+            "https://nctbbook.bd/book/class-9-10-physics/",
+            "https://aski.study/ssc/physics"
+          ],
+          "chapters": [
+            {
+              "n": 1,
+              "title_bn": "ভৌত রাশি এবং তাদের পরিমাপ",
+              "title_en": "Physical Quantities and Their Measurements",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 2,
+              "title_bn": "গতি",
+              "title_en": "Motion",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 3,
+              "title_bn": "বল",
+              "title_en": "Force",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 4,
+              "title_bn": "কাজ, ক্ষমতা ও শক্তি",
+              "title_en": "Work, Power and Energy",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 5,
+              "title_bn": "পদার্থের অবস্থা ও চাপ",
+              "title_en": "State of Matter and Pressure",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 6,
+              "title_bn": "বস্তুর ওপর তাপের প্রভাব",
+              "title_en": "Effect of Heat on Matter",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 7,
+              "title_bn": "তরঙ্গ ও শব্দ",
+              "title_en": "Waves and Sound",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 8,
+              "title_bn": "আলোর প্রতিফলন",
+              "title_en": "Reflection of Light",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 9,
+              "title_bn": "আলোর প্রতিসরণ",
+              "title_en": "Refraction of Light",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 10,
+              "title_bn": "স্থির বিদ্যুৎ",
+              "title_en": "Static Electricity",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 11,
+              "title_bn": "চল বিদ্যুৎ",
+              "title_en": "Current Electricity",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 12,
+              "title_bn": "বিদ্যুতের চৌম্বক ক্রিয়া",
+              "title_en": "Magnetic Effects of Current",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 13,
+              "title_bn": "তেজস্ক্রিয়তা ও ইলেকট্রনিকস",
+              "title_en": "Radioactivity and Electronics",
+              "points": 50,
+              "type": "lesson"
+            }
+          ],
+          "chapter_count": 13,
+          "chapter_points": 650,
+          "boss_test_points": 100,
+          "total_points": 750
+        },
+        {
+          "id": "chemistry",
+          "name_bn": "রসায়ন",
+          "name_en": "Chemistry",
+          "verified": true,
+          "note": "",
+          "sources": [
+            "https://nctbbook.bd/book/class-9-10-chemistry/",
+            "https://aski.study/ssc/chemistry"
+          ],
+          "chapters": [
+            {
+              "n": 1,
+              "title_bn": "রসায়নের ধারণা",
+              "title_en": "Concepts of Chemistry",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 2,
+              "title_bn": "পদার্থের অবস্থা",
+              "title_en": "States of Matter",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 3,
+              "title_bn": "পদার্থের গঠন",
+              "title_en": "Structure of Matter",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 4,
+              "title_bn": "পর্যায় সারণি",
+              "title_en": "Periodic Table",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 5,
+              "title_bn": "রাসায়নিক বন্ধন",
+              "title_en": "Chemical Bond",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 6,
+              "title_bn": "মোলের ধারণা ও রাসায়নিক গণনা",
+              "title_en": "Concept of Mole and Chemical Counting",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 7,
+              "title_bn": "রাসায়নিক বিক্রিয়া",
+              "title_en": "Chemical Reactions",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 8,
+              "title_bn": "রসায়ন ও শক্তি",
+              "title_en": "Chemistry and Energy",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 9,
+              "title_bn": "অ্যাসিড-ক্ষারক সমতা",
+              "title_en": "Acid-Base Balance",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 10,
+              "title_bn": "খনিজ সম্পদ: ধাতু-অধাতু",
+              "title_en": "Mineral Resources: Metals and Non-metals",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 11,
+              "title_bn": "জীবাশ্ম জ্বালানী ও জৈব যৌগ",
+              "title_en": "Fossil Fuels and Organic Compounds (English unverified; older: Mineral Resources: Fossils)",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 12,
+              "title_bn": "আমাদের জীবনে রসায়ন",
+              "title_en": "Chemistry in Our Lives",
+              "points": 50,
+              "type": "lesson"
+            }
+          ],
+          "chapter_count": 12,
+          "chapter_points": 600,
+          "boss_test_points": 100,
+          "total_points": 700
+        },
+        {
+          "id": "biology",
+          "name_bn": "জীববিজ্ঞান",
+          "name_en": "Biology",
+          "verified": true,
+          "note": "",
+          "sources": [
+            "https://nctbbook.bd/book/class-9-10-biology/",
+            "https://aski.study/ssc/biology"
+          ],
+          "chapters": [
+            {
+              "n": 1,
+              "title_bn": "জীববিজ্ঞান ও শ্রেণিবিন্যাস পাঠ",
+              "title_en": "Biology and Classification (English unverified; older: জীবন পাঠ / Lessons on Life)",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 2,
+              "title_bn": "জীবকোষ ও টিস্যু",
+              "title_en": "Cells and Tissues of Living Beings",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 3,
+              "title_bn": "কোষ বিভাজন",
+              "title_en": "Cell Division",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 4,
+              "title_bn": "জীবনীশক্তি",
+              "title_en": "Bioenergetics",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 5,
+              "title_bn": "খাদ্য, পুষ্টি এবং পরিপাক",
+              "title_en": "Food, Nutrition and Digestion",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 6,
+              "title_bn": "জীবে পরিবহণ",
+              "title_en": "Transport in Living Beings",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 7,
+              "title_bn": "গ্যাসীয় বিনিময়",
+              "title_en": "Exchange of Gases",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 8,
+              "title_bn": "রেচন প্রক্রিয়া",
+              "title_en": "Excretory System",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 9,
+              "title_bn": "মানব কঙ্কাল ও চলন",
+              "title_en": "Human Skeleton and Movement (English unverified; older: দৃঢ়তা প্রদান ও চলন)",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 10,
+              "title_bn": "সমন্বয়",
+              "title_en": "Coordination",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 11,
+              "title_bn": "জীবের প্রজনন",
+              "title_en": "Reproduction",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 12,
+              "title_bn": "জীবের বংশগতি ও জৈব অভিব্যক্তি",
+              "title_en": "Heredity and Evolution",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 13,
+              "title_bn": "জীবের পরিবেশ",
+              "title_en": "Environment of Living Beings",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 14,
+              "title_bn": "জীবপ্রযুক্তি",
+              "title_en": "Biotechnology",
+              "points": 50,
+              "type": "lesson"
+            }
+          ],
+          "chapter_count": 14,
+          "chapter_points": 700,
+          "boss_test_points": 100,
+          "total_points": 800
+        },
+        {
+          "id": "higher-mathematics",
+          "name_bn": "উচ্চতর গণিত",
+          "name_en": "Higher Mathematics",
+          "verified": true,
+          "note": "",
+          "sources": [
+            "https://nctbbook.bd/book/class-9-10-higher-mathematics/",
+            "https://aski.study/bn/ssc/higher-math"
+          ],
+          "chapters": [
+            {
+              "n": 1,
+              "title_bn": "সেট ও ফাংশন",
+              "title_en": "Set and Function",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 2,
+              "title_bn": "বীজগাণিতিক রাশি",
+              "title_en": "Algebraic Expression",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 3,
+              "title_bn": "পিথাগোরাসের উপপাদ্যের বিস্তৃতি",
+              "title_en": "Extension of Pythagoras' Theorem (English unverified; older: জ্যামিতি / Geometry)",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 4,
+              "title_bn": "জ্যামিতিক অঙ্কন",
+              "title_en": "Geometric Constructions",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 5,
+              "title_bn": "সমীকরণ",
+              "title_en": "Equation",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 6,
+              "title_bn": "অসমতা",
+              "title_en": "Inequality",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 7,
+              "title_bn": "অসীম ধারা",
+              "title_en": "Infinite Series",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 8,
+              "title_bn": "ত্রিকোণমিতি",
+              "title_en": "Trigonometry",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 9,
+              "title_bn": "সূচকীয় ও লগারিদমীয় ফাংশন",
+              "title_en": "Exponential and Logarithmic Functions",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 10,
+              "title_bn": "দ্বিপদী বিস্তৃতি",
+              "title_en": "Binomial Expansion",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 11,
+              "title_bn": "স্থানাঙ্ক জ্যামিতি",
+              "title_en": "Coordinate Geometry",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 12,
+              "title_bn": "সমতলীয় ভেক্টর",
+              "title_en": "Planar Vector",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 13,
+              "title_bn": "ঘন জ্যামিতি",
+              "title_en": "Solid Geometry",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 14,
+              "title_bn": "সম্ভাবনা",
+              "title_en": "Probability",
+              "points": 50,
+              "type": "lesson"
+            }
+          ],
+          "chapter_count": 14,
+          "chapter_points": 700,
+          "boss_test_points": 100,
+          "total_points": 800
+        },
+        {
+          "id": "bgs",
+          "name_bn": "বাংলাদেশ ও বিশ্বপরিচয়",
+          "name_en": "Bangladesh and Global Studies",
+          "verified": false,
+          "note": "16 claimed-2027 composition (new ch3, no SDG chapter). 2026 book=15 (no ch3, SDG present in older 16). Composition unverified against official NCTB 2027 catalogue — verify with school book contents page.",
+          "sources": [
+            "https://nctbbook.bd/book/class-9-10-bangladesh-and-global-studies/"
+          ],
+          "chapters": [
+            {
+              "n": 1,
+              "title_bn": "পূর্ব বাংলার আন্দোলন ও জাতীয়তাবাদের উত্থান (১৯৪৭–১৯৭০)",
+              "title_en": "The Political Movement in East Bengal and the Rise of Nationalism (1947–1970)",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 2,
+              "title_bn": "বাংলাদেশের স্বাধীনতা",
+              "title_en": "The Independence of Bangladesh",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 3,
+              "title_bn": "বাংলাদেশ রাষ্ট্রসত্তা বিনির্মাণের স্থপতিবৃন্দ",
+              "title_en": "Architects of the Bangladesh State (English unverified; claimed-2027 new chapter)",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 4,
+              "title_bn": "সৌরজগৎ ও ভূমণ্ডল",
+              "title_en": "The Solar System and the Earth",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 5,
+              "title_bn": "বাংলাদেশের ভূ-প্রকৃতি ও প্রাকৃতিক দুর্যোগ",
+              "title_en": "Topography and Natural Disasters of Bangladesh (claimed-2027 rename)",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 6,
+              "title_bn": "বাংলাদেশের নদ-নদী ও প্রাকৃতিক সম্পদ",
+              "title_en": "The Rivers of Bangladesh and the Natural Resources",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 7,
+              "title_bn": "রাষ্ট্র, নাগরিকতা ও আইন",
+              "title_en": "The State, Citizenship and Law",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 8,
+              "title_bn": "বাংলাদেশ সরকারের বিভিন্ন অঙ্গ ও প্রশাসন ব্যবস্থা",
+              "title_en": "The Organs of Bangladesh Government and the Administrative Systems",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 9,
+              "title_bn": "বাংলাদেশের গণতন্ত্র ও নির্বাচন ব্যবস্থা",
+              "title_en": "The Democracy of Bangladesh and the Election System",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 10,
+              "title_bn": "জাতিসংঘ ও বাংলাদেশ",
+              "title_en": "The United Nations and Bangladesh",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 11,
+              "title_bn": "জাতীয় সম্পদ ও অর্থনৈতিক ব্যবস্থা",
+              "title_en": "The National Resources and the Economic Systems",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 12,
+              "title_bn": "অর্থনৈতিক নির্দেশকসমূহ ও বাংলাদেশের অর্থনীতির প্রকৃতি",
+              "title_en": "The Economic Indicators and the Nature of the Economy of Bangladesh",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 13,
+              "title_bn": "বাংলাদেশ সরকারের অর্থ ও ব্যাংক ব্যবস্থা",
+              "title_en": "The Financial and Banking Systems of the Government of Bangladesh",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 14,
+              "title_bn": "বাংলাদেশের পরিবার কাঠামো ও সামাজিকীকরণ",
+              "title_en": "The Family Structure of Bangladesh and Socialisation",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 15,
+              "title_bn": "বাংলাদেশের সামাজিক পরিবর্তন",
+              "title_en": "The Social Change of Bangladesh",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 16,
+              "title_bn": "বাংলাদেশের সামাজিক সমস্যা ও প্রতিকার",
+              "title_en": "Social Problems of Bangladesh and Their Remedies",
+              "points": 40,
+              "type": "lesson"
+            }
+          ],
+          "chapter_count": 16,
+          "chapter_points": 640,
+          "boss_test_points": 100,
+          "total_points": 740
+        }
+      ],
+      "totals": {
+        "subjects": 5,
+        "chapters": 69,
+        "points": 3790
+      }
+    },
+    "humanities": {
+      "label": "Humanities (appendix)",
+      "subjects": [
+        {
+          "id": "history",
+          "name_bn": "বাংলাদেশের ইতিহাস ও বিশ্বসভ্যতা",
+          "name_en": "History of Bangladesh and World Civilization",
+          "verified": true,
+          "note": "13 (2027 restructured). 15=pre-2025 stale count.",
+          "sources": [
+            "https://nctbbook.bd/book/class-9-10-history-of-bangladesh-and-world-civilization/"
+          ],
+          "chapters": [
+            {
+              "n": 1,
+              "title_bn": "ইতিহাস পরিচিতি",
+              "title_en": "Introduction to History",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 2,
+              "title_bn": "বিশ্বসভ্যতা",
+              "title_en": "World Civilization",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 3,
+              "title_bn": "প্রাচীন বাংলার জনপদ ও রাজনৈতিক ইতিহাস",
+              "title_en": "Janapadas and Political History of Ancient Bengal (English unverified)",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 4,
+              "title_bn": "প্রাচীন বাংলার সামাজিক, অর্থনৈতিক ও সাংস্কৃতিক ইতিহাস",
+              "title_en": "Social, Economic and Cultural History of Ancient Bengal",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 5,
+              "title_bn": "মধ্যযুগের বাংলার রাজনৈতিক ইতিহাস",
+              "title_en": "Political History of Bengal in the Middle Age",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 6,
+              "title_bn": "মধ্যযুগের বাংলার সামাজিক, অর্থনৈতিক ও সাংস্কৃতিক ইতিহাস",
+              "title_en": "Social, Economic and Cultural History of the Medieval Bengal",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 7,
+              "title_bn": "বাংলায় ইংরেজ শাসনের সূচনাপর্ব",
+              "title_en": "The Beginning of British Rule in Bengal",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 8,
+              "title_bn": "ইংরেজ শাসনামলে বাংলায় প্রতিরোধ, নবজাগরণ ও সংস্কার আন্দোলন",
+              "title_en": "Resistance, Renaissance and Reform Movements in Bengal during British Rule",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 9,
+              "title_bn": "ইংরেজ শাসনামলে বাংলার স্বাধিকার আন্দোলন",
+              "title_en": "Movements for Right to Self-determination in Bengal during British Period",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 10,
+              "title_bn": "ভাষা আন্দোলন ও পরবর্তী রাজনৈতিক ঘটনাপ্রবাহ",
+              "title_en": "The Language Movement and Subsequent Political Events",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 11,
+              "title_bn": "সামরিক শাসন ও স্বাধিকার আন্দোলন",
+              "title_en": "Military Rule and the Movements for Right of Self-determination",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 12,
+              "title_bn": "বাংলাদেশের মুক্তিযুদ্ধ",
+              "title_en": "The Liberation War of Bangladesh",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 13,
+              "title_bn": "স্বাধীন বাংলাদেশ: ঘটনাপ্রবাহ ও গণতান্ত্রিক বিকাশ",
+              "title_en": "Independent Bangladesh: Course of Events and Democratic Development (English unverified)",
+              "points": 40,
+              "type": "lesson"
+            }
+          ],
+          "chapter_count": 13,
+          "chapter_points": 520,
+          "boss_test_points": 100,
+          "total_points": 620
+        },
+        {
+          "id": "geography",
+          "name_bn": "ভূগোল ও পরিবেশ",
+          "name_en": "Geography and Environment",
+          "verified": true,
+          "note": "",
+          "sources": [
+            "https://nctbbook.bd/book/class-9-10-geography-and-environment/"
+          ],
+          "chapters": [
+            {
+              "n": 1,
+              "title_bn": "ভূগোল ও পরিবেশ",
+              "title_en": "Geography and Environment",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 2,
+              "title_bn": "মহাবিশ্ব ও আমাদের পৃথিবী",
+              "title_en": "The Universe and Our Earth",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 3,
+              "title_bn": "মানচিত্র পঠন ও ব্যবহার",
+              "title_en": "Map Reading and Its Uses",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 4,
+              "title_bn": "পৃথিবীর অভ্যন্তরীণ ও বাহ্যিক গঠন",
+              "title_en": "Internal and External Structure of the Earth",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 5,
+              "title_bn": "বায়ুমণ্ডল",
+              "title_en": "Atmosphere",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 6,
+              "title_bn": "বারিমণ্ডল",
+              "title_en": "Hydrosphere",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 7,
+              "title_bn": "জনসংখ্যা",
+              "title_en": "Population",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 8,
+              "title_bn": "মানববসতি",
+              "title_en": "Human Settlements",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 9,
+              "title_bn": "সম্পদ ও অর্থনৈতিক কার্যাবলি",
+              "title_en": "Resources and Economic Activities",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 10,
+              "title_bn": "বাংলাদেশের ভৌগোলিক বিবরণ",
+              "title_en": "Geographical Description of Bangladesh",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 11,
+              "title_bn": "বাংলাদেশের সম্পদ ও শিল্প",
+              "title_en": "Resources and Industries of Bangladesh",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 12,
+              "title_bn": "বাংলাদেশের যোগাযোগ ব্যবস্থা ও বাণিজ্য",
+              "title_en": "Transport System and Trade of Bangladesh",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 13,
+              "title_bn": "বাংলাদেশের উন্নয়ন কর্মকাণ্ড ও পরিবেশের ভারসাম্য",
+              "title_en": "Development Activities of Bangladesh and Environmental Balance",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 14,
+              "title_bn": "বাংলাদেশের প্রাকৃতিক দুর্যোগ",
+              "title_en": "Natural Disaster of Bangladesh",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 15,
+              "title_bn": "টেকসই উন্নয়ন-অভীষ্ট (এসডিজি)",
+              "title_en": "Sustainable Development Goals (SDG)",
+              "points": 40,
+              "type": "lesson"
+            }
+          ],
+          "chapter_count": 15,
+          "chapter_points": 600,
+          "boss_test_points": 100,
+          "total_points": 700
+        },
+        {
+          "id": "civics",
+          "name_bn": "পৌরনীতি ও নাগরিকতা",
+          "name_en": "Civics and Citizenship",
+          "verified": false,
+          "note": "10 verified 2026; 2027 count+first/last only. 11=old edition.",
+          "sources": [
+            "https://nctbbook.bd/class-9-book/"
+          ],
+          "chapters": [
+            {
+              "n": 1,
+              "title_bn": "পৌরনীতি ও নাগরিকতা",
+              "title_en": "Civics and Citizenship",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 2,
+              "title_bn": "নাগরিক ও নাগরিকতা",
+              "title_en": "Citizen and Citizenship",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 3,
+              "title_bn": "আইন, স্বাধীনতা ও সাম্য",
+              "title_en": "Law, Liberty and Equality",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 4,
+              "title_bn": "রাষ্ট্র ও সরকার ব্যবস্থা",
+              "title_en": "State and System of Government",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 5,
+              "title_bn": "সংবিধান",
+              "title_en": "Constitution",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 6,
+              "title_bn": "বাংলাদেশের সরকার ব্যবস্থা",
+              "title_en": "Government System in Bangladesh",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 7,
+              "title_bn": "গণতন্ত্রে রাজনৈতিক দল ও নির্বাচন ব্যবস্থা",
+              "title_en": "Political Parties and Election System in Democracy",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 8,
+              "title_bn": "বাংলাদেশের স্থানীয় সরকার ব্যবস্থা",
+              "title_en": "Local Government System in Bangladesh",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 9,
+              "title_bn": "নাগরিক সমস্যা ও আমাদের করণীয়",
+              "title_en": "Problems of Citizens and Our Responsibilities",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 10,
+              "title_bn": "বাংলাদেশ ও আন্তর্জাতিক সংগঠন",
+              "title_en": "Bangladesh and International Organizations",
+              "points": 40,
+              "type": "lesson"
+            }
+          ],
+          "chapter_count": 10,
+          "chapter_points": 400,
+          "boss_test_points": 100,
+          "total_points": 500
+        },
+        {
+          "id": "economics",
+          "name_bn": "অর্থনীতি",
+          "name_en": "Economics",
+          "verified": true,
+          "note": "",
+          "sources": [
+            "https://nctbbook.bd/book/class-9-10-economics/"
+          ],
+          "chapters": [
+            {
+              "n": 1,
+              "title_bn": "অর্থনীতি পরিচয়",
+              "title_en": "Introduction to Economics",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 2,
+              "title_bn": "অর্থনীতির গুরুত্বপূর্ণ ধারণাসমূহ",
+              "title_en": "The Important Ideas of Economics",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 3,
+              "title_bn": "উপযোগ, চাহিদা, জোগান ও ভারসাম্য",
+              "title_en": "Utility, Demand, Supply, and Equilibrium",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 4,
+              "title_bn": "উৎপাদন ও সংগঠন",
+              "title_en": "Production and Organization",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 5,
+              "title_bn": "বাজার",
+              "title_en": "Market",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 6,
+              "title_bn": "জাতীয় আয় ও এর পরিমাপ",
+              "title_en": "National Income and Its Measurement",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 7,
+              "title_bn": "অর্থ ও ব্যাংক ব্যবস্থা",
+              "title_en": "Money and Banking System",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 8,
+              "title_bn": "বাংলাদেশের অর্থনীতি",
+              "title_en": "The Economy of Bangladesh",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 9,
+              "title_bn": "বাংলাদেশের গুরুত্বপূর্ণ অর্থনৈতিক প্রসঙ্গ",
+              "title_en": "Important Economic Issues in Bangladesh",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 10,
+              "title_bn": "বাংলাদেশ সরকারের অর্থব্যবস্থা",
+              "title_en": "The Public Finance of Bangladesh Government",
+              "points": 40,
+              "type": "lesson"
+            }
+          ],
+          "chapter_count": 10,
+          "chapter_points": 400,
+          "boss_test_points": 100,
+          "total_points": 500
+        },
+        {
+          "id": "general-science",
+          "name_bn": "বিজ্ঞান",
+          "name_en": "Science (Humanities/Business)",
+          "verified": true,
+          "note": "11 in 2026/claimed-2027 TOC; older book 14 (adds জীবপ্রযুক্তি, সবাই কাছাকাছি, জীবন বাঁচাতে বিজ্ঞান).",
+          "sources": [
+            "https://nctbbook.bd/book/class-9-10-science/"
+          ],
+          "chapters": [
+            {
+              "n": 1,
+              "title_bn": "উন্নততর জীবনধারা",
+              "title_en": "Healthy Life, Better Living",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 2,
+              "title_bn": "জীবনের জন্য পানি",
+              "title_en": "Water for Life",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 3,
+              "title_bn": "হৃদ্‌যন্ত্রের যত কথা এবং অন্যান্য",
+              "title_en": "All about Heart and others",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 4,
+              "title_bn": "নবজীবনের সূচনা",
+              "title_en": "Starting a New Life",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 5,
+              "title_bn": "দেখতে হলে আলো চাই",
+              "title_en": "Light for Sight",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 6,
+              "title_bn": "পলিমার",
+              "title_en": "Polymer",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 7,
+              "title_bn": "অম্ল, ক্ষারক ও লবণের ব্যবহার",
+              "title_en": "Use of Acids, Bases and Salts",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 8,
+              "title_bn": "আমাদের সম্পদ",
+              "title_en": "Our Resources",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 9,
+              "title_bn": "দুর্যোগের সাথে বসবাস",
+              "title_en": "Living with Disasters",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 10,
+              "title_bn": "এসো বলকে জানি",
+              "title_en": "Let Us Know About Force",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 11,
+              "title_bn": "প্রাত্যহিক জীবনে তড়িৎ",
+              "title_en": "Electricity in Everyday Life",
+              "points": 40,
+              "type": "lesson"
+            }
+          ],
+          "chapter_count": 11,
+          "chapter_points": 440,
+          "boss_test_points": 100,
+          "total_points": 540
+        }
+      ],
+      "totals": {
+        "subjects": 5,
+        "chapters": 59,
+        "points": 2860
+      }
+    },
+    "business": {
+      "label": "Business Studies (appendix)",
+      "subjects": [
+        {
+          "id": "accounting",
+          "name_bn": "হিসাববিজ্ঞান",
+          "name_en": "Accounting",
+          "verified": true,
+          "note": "",
+          "sources": [
+            "https://nctbbook.bd/book/class-9-10-accounting/"
+          ],
+          "chapters": [
+            {
+              "n": 1,
+              "title_bn": "হিসাববিজ্ঞান পরিচিতি",
+              "title_en": "Introduction to Accounting",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 2,
+              "title_bn": "লেনদেন",
+              "title_en": "Transaction",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 3,
+              "title_bn": "দু তরফা দাখিলা পদ্ধতি",
+              "title_en": "Double Entry System",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 4,
+              "title_bn": "মূলধন ও মুনাফা জাতীয় লেনদেন",
+              "title_en": "Capital and Revenue Transactions",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 5,
+              "title_bn": "হিসাব",
+              "title_en": "Accounts",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 6,
+              "title_bn": "জাবেদা",
+              "title_en": "Journal",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 7,
+              "title_bn": "খতিয়ান",
+              "title_en": "Ledger",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 8,
+              "title_bn": "নগদান বই",
+              "title_en": "Cash Book",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 9,
+              "title_bn": "রেওয়ামিল",
+              "title_en": "Trial Balance",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 10,
+              "title_bn": "আর্থিক বিবরণী",
+              "title_en": "Financial Statements",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 11,
+              "title_bn": "পণ্যের ক্রয়মূল্য, উৎপাদন ব্যয় ও বিক্রয়মূল্য",
+              "title_en": "Purchase Price of Products, Production Cost and Selling Price",
+              "points": 50,
+              "type": "lesson"
+            },
+            {
+              "n": 12,
+              "title_bn": "পারিবারিক ও আত্মকর্মসংস্থানমূলক উদ্যোগের হিসাব",
+              "title_en": "Account of Family and Self Employment Initiative",
+              "points": 50,
+              "type": "lesson"
+            }
+          ],
+          "chapter_count": 12,
+          "chapter_points": 600,
+          "boss_test_points": 100,
+          "total_points": 700
+        },
+        {
+          "id": "finance-banking",
+          "name_bn": "ফিন্যান্স ও ব্যাংকিং",
+          "name_en": "Finance and Banking",
+          "verified": true,
+          "note": "Share/Bond/Debenture is ch3 in current order (was ch7 pre-2026).",
+          "sources": [
+            "https://nctbbook.bd/book/class-9-10-finance-and-banking/"
+          ],
+          "chapters": [
+            {
+              "n": 1,
+              "title_bn": "অর্থায়ন ও ব্যবসায় অর্থায়ন",
+              "title_en": "Finance and Business Finance",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 2,
+              "title_bn": "অর্থায়নের উৎস",
+              "title_en": "Sources of Finance",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 3,
+              "title_bn": "শেয়ার, বন্ড ও ডিবেঞ্চার",
+              "title_en": "Share, Bond and Debenture",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 4,
+              "title_bn": "অর্থের সময়মূল্য",
+              "title_en": "Time Value of Money",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 5,
+              "title_bn": "ঝুঁকি ও অনিশ্চয়তা",
+              "title_en": "Risk and Uncertainty",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 6,
+              "title_bn": "মূলধনি আয়-ব্যয় প্রাক্কলন",
+              "title_en": "Capital Budgeting",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 7,
+              "title_bn": "মূলধন ব্যয়",
+              "title_en": "Cost of Capital",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 8,
+              "title_bn": "মুদ্রা, ব্যাংক ও ব্যাংকিং",
+              "title_en": "Currency, Bank and Banking",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 9,
+              "title_bn": "ব্যাংকিং ব্যবসায় ও তার ধরন",
+              "title_en": "Banking Business and Types",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 10,
+              "title_bn": "বাণিজ্যিক ব্যাংক",
+              "title_en": "Commercial Banks",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 11,
+              "title_bn": "ব্যাংকের আমানত",
+              "title_en": "Bank Deposit",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 12,
+              "title_bn": "ব্যাংক ও গ্রাহক",
+              "title_en": "Bank and Client",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 13,
+              "title_bn": "কেন্দ্রীয় ব্যাংক",
+              "title_en": "Central Bank",
+              "points": 40,
+              "type": "lesson"
+            }
+          ],
+          "chapter_count": 13,
+          "chapter_points": 520,
+          "boss_test_points": 100,
+          "total_points": 620
+        },
+        {
+          "id": "business-entrepreneurship",
+          "name_bn": "ব্যবসায় উদ্যোগ",
+          "name_en": "Business Entrepreneurship",
+          "verified": true,
+          "note": "",
+          "sources": [
+            "https://nctbbook.bd/book/class-9-10-business-entrepreneurship/"
+          ],
+          "chapters": [
+            {
+              "n": 1,
+              "title_bn": "ব্যবসায় পরিচিতি",
+              "title_en": "Introduction to Business",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 2,
+              "title_bn": "ব্যবসায় উদ্যোগ ও উদ্যোক্তা",
+              "title_en": "Business Entrepreneurship and Entrepreneur",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 3,
+              "title_bn": "আত্মকর্মসংস্থান",
+              "title_en": "Self-Employment",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 4,
+              "title_bn": "মালিকানার ভিত্তিতে ব্যবসায়",
+              "title_en": "Business Based on Ownership",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 5,
+              "title_bn": "ব্যবসায়ের আইনগত দিক",
+              "title_en": "Legal Aspects of Business",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 6,
+              "title_bn": "ব্যবসায় পরিকল্পনা",
+              "title_en": "Business Plan",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 7,
+              "title_bn": "বাংলাদেশের শিল্প",
+              "title_en": "Industries of Bangladesh",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 8,
+              "title_bn": "ব্যবসায় প্রতিষ্ঠানের ব্যবস্থাপনা",
+              "title_en": "Management of Business Organization",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 9,
+              "title_bn": "বিপণন",
+              "title_en": "Marketing",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 10,
+              "title_bn": "ব্যবসায় উদ্যোগ উন্নয়নে সহায়ক সেবা",
+              "title_en": "Assistance for Entrepreneurship Development",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 11,
+              "title_bn": "ব্যবসায়ে নৈতিকতা ও সামাজিক দায়বদ্ধতা",
+              "title_en": "Ethics and Social Responsibilities in Business",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 12,
+              "title_bn": "সফল উদ্যোক্তাদের জীবনী থেকে শিক্ষণীয়",
+              "title_en": "Lessons to Learn from the Lives of Successful Entrepreneurs",
+              "points": 40,
+              "type": "lesson"
+            }
+          ],
+          "chapter_count": 12,
+          "chapter_points": 480,
+          "boss_test_points": 100,
+          "total_points": 580
+        }
+      ],
+      "totals": {
+        "subjects": 3,
+        "chapters": 37,
+        "points": 1900
+      }
+    },
+    "optional": {
+      "label": "Optional / 4th subject (appendix; Higher Maths also optional for non-science)",
+      "subjects": [
+        {
+          "id": "agriculture",
+          "name_bn": "কৃষিশিক্ষা",
+          "name_en": "Agriculture Studies",
+          "verified": true,
+          "note": "",
+          "sources": [
+            "https://rehmanahmad.com/textbooks/bangladesh/class-9/agriculture-studies/"
+          ],
+          "chapters": [
+            {
+              "n": 1,
+              "title_bn": "কৃষি প্রযুক্তি",
+              "title_en": "Agricultural Technology",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 2,
+              "title_bn": "কৃষি উপকরণ",
+              "title_en": "Agricultural Inputs",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 3,
+              "title_bn": "কৃষি ও জলবায়ু",
+              "title_en": "Agriculture and Climate",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 4,
+              "title_bn": "কৃষিজ উৎপাদন",
+              "title_en": "Agricultural Production",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 5,
+              "title_bn": "বনায়ন",
+              "title_en": "Afforestation",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 6,
+              "title_bn": "কৃষি সমবায়",
+              "title_en": "Agricultural Co-operatives",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 7,
+              "title_bn": "পারিবারিক খামার",
+              "title_en": "Family Farming",
+              "points": 40,
+              "type": "lesson"
+            }
+          ],
+          "chapter_count": 7,
+          "chapter_points": 280,
+          "boss_test_points": 100,
+          "total_points": 380
+        },
+        {
+          "id": "home-science",
+          "name_bn": "গার্হস্থ্যবিজ্ঞান",
+          "name_en": "Home Science",
+          "verified": true,
+          "note": "18 chapters, 4 parts.",
+          "sources": [],
+          "chapters": [
+            {
+              "n": 1,
+              "title_bn": "গৃহ ব্যবস্থাপনা",
+              "title_en": "Home Management",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 2,
+              "title_bn": "গৃহ ব্যবস্থাপক",
+              "title_en": "Home Manager",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 3,
+              "title_bn": "গৃহ সম্পদ",
+              "title_en": "Home Resource",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 4,
+              "title_bn": "গৃহ সম্পদের ব্যবস্থাপনা",
+              "title_en": "Home Resource Management",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 5,
+              "title_bn": "গৃহের অভ্যন্তরীণ সজ্জা",
+              "title_en": "Interior Decoration of Home",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 6,
+              "title_bn": "শিশুর বর্ধন ও বিকাশ",
+              "title_en": "Growth and Development of Child",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 7,
+              "title_bn": "শিশুর বিকাশ ও পারিবারিক পরিবেশ",
+              "title_en": "Child Development & Family Environment",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 8,
+              "title_bn": "কৈশোরের মনোসামাজিক সমস্যা-প্রতিকার ও প্রতিরোধ",
+              "title_en": "Psycho-Social Problems of Adolescence — Remedies and Prevention",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 9,
+              "title_bn": "প্রতিবন্ধী শিশু",
+              "title_en": "Retarded Child (book's exact EV wording)",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 10,
+              "title_bn": "খাদ্যের কাজ ও উপাদান",
+              "title_en": "Functions of Food and Nutrients",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 11,
+              "title_bn": "খাদ্যের পরিপাক ও খাদ্য পরিকল্পনা",
+              "title_en": "Digestion of Foods and Planning of Meals",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 12,
+              "title_bn": "নিয়মতান্ত্রিক জীবনযাপন ও খাদ্য ব্যবস্থাপনা",
+              "title_en": "Disciplined Lifestyle and Meal Planning",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 13,
+              "title_bn": "খাদ্য প্রস্তুত ও পরিবেশন",
+              "title_en": "Preparing and Serving of Food",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 14,
+              "title_bn": "বয়ন তন্তু",
+              "title_en": "Textile Fibres",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 15,
+              "title_bn": "পোশাকের শিল্প উপাদান ও শিল্প নীতি",
+              "title_en": "Art Elements and Art Principles of Textile",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 16,
+              "title_bn": "বস্ত্রছাপা ও রংকরণ",
+              "title_en": "Printing and Colouring in Clothing",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 17,
+              "title_bn": "ড্রাফটিং",
+              "title_en": "Drafting",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 18,
+              "title_bn": "পোশাকের যত্ন ও পারিপাট্য",
+              "title_en": "Clothing Care & Tidiness in Clothing",
+              "points": 30,
+              "type": "lesson"
+            }
+          ],
+          "chapter_count": 18,
+          "chapter_points": 540,
+          "boss_test_points": 100,
+          "total_points": 640
+        },
+        {
+          "id": "arts-crafts",
+          "name_bn": "চারু ও কারুকলা",
+          "name_en": "Arts and Crafts",
+          "verified": true,
+          "note": "7 chapters + colour plates (not a chapter).",
+          "sources": [],
+          "chapters": [
+            {
+              "n": 1,
+              "title_bn": "শিল্পকলা",
+              "title_en": "Fine Arts",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 2,
+              "title_bn": "দেশ-বিদেশের উল্লেখযোগ্য শিল্পী ও শিল্পকর্ম",
+              "title_en": "The Great National and International Artists and Artworks",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 3,
+              "title_bn": "বাঙালি লোকজীবনে চারু ও কারুকলা",
+              "title_en": "Fine Arts and Crafts in Bengali Rural Life",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 4,
+              "title_bn": "আঁকতে হলে জানতে হবে",
+              "title_en": "Learn and Draw",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 5,
+              "title_bn": "ব্যবহারিক শিল্পকলা",
+              "title_en": "Practical Art",
+              "points": 30,
+              "type": "practical"
+            },
+            {
+              "n": 6,
+              "title_bn": "বাস্তব ও স্মৃতি থেকে অনুশীলন",
+              "title_en": "Practice from Practical Objects and Memory",
+              "points": 30,
+              "type": "practical"
+            },
+            {
+              "n": 7,
+              "title_bn": "কারুকলা",
+              "title_en": "Crafts",
+              "points": 30,
+              "type": "lesson"
+            }
+          ],
+          "chapter_count": 7,
+          "chapter_points": 210,
+          "boss_test_points": 100,
+          "total_points": 310
+        },
+        {
+          "id": "pali",
+          "name_bn": "পালি",
+          "name_en": "Pali",
+          "verified": true,
+          "note": "No English Version; English are glosses.",
+          "sources": [],
+          "chapters": [
+            {
+              "n": 1,
+              "title_bn": "জাতক",
+              "title_en": "Jataka",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 2,
+              "title_bn": "মহাবগ্গ",
+              "title_en": "Mahavagga",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 3,
+              "title_bn": "অট্ঠকথা",
+              "title_en": "Atthakatha",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 4,
+              "title_bn": "খুদ্দক পাঠ",
+              "title_en": "Khuddaka Patha",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 5,
+              "title_bn": "ধম্মপদ",
+              "title_en": "Dhammapada",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 6,
+              "title_bn": "বুদ্ধ বংস",
+              "title_en": "Buddhavamsa",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 7,
+              "title_bn": "বিসুদ্ধিমগ্গ",
+              "title_en": "Visuddhimagga",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 8,
+              "title_bn": "ব্যাকরণ",
+              "title_en": "Grammar",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 9,
+              "title_bn": "শব্দরূপ",
+              "title_en": "Declension of Words",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 10,
+              "title_bn": "ধাতুরূপ",
+              "title_en": "Conjugation of Roots",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 11,
+              "title_bn": "কারক ও বিভক্তি",
+              "title_en": "Karaka and Vibhakti",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 12,
+              "title_bn": "অব্যয়",
+              "title_en": "Indeclinables",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 13,
+              "title_bn": "সমাস",
+              "title_en": "Compound",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 14,
+              "title_bn": "নিজন্ত ক্রিয়া",
+              "title_en": "Causative Verb",
+              "points": 30,
+              "type": "lesson"
+            },
+            {
+              "n": 15,
+              "title_bn": "অনুবাদ",
+              "title_en": "Translation",
+              "points": 30,
+              "type": "lesson"
+            }
+          ],
+          "chapter_count": 15,
+          "chapter_points": 450,
+          "boss_test_points": 100,
+          "total_points": 550
+        },
+        {
+          "id": "music",
+          "name_bn": "সংগীত",
+          "name_en": "Music",
+          "verified": true,
+          "note": "4 chapters (theory 2 + practical 2), sub-sections in book.",
+          "sources": [],
+          "chapters": [
+            {
+              "n": 1,
+              "title_bn": "সংগীতের নীতি",
+              "title_en": "Principles of Music",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 2,
+              "title_bn": "সংগীতের ইতিহাস",
+              "title_en": "History of Music",
+              "points": 40,
+              "type": "lesson"
+            },
+            {
+              "n": 3,
+              "title_bn": "শাস্ত্রীয় সংগীত",
+              "title_en": "Classical Music",
+              "points": 40,
+              "type": "practical"
+            },
+            {
+              "n": 4,
+              "title_bn": "বাংলা গান",
+              "title_en": "Bengali Songs",
+              "points": 40,
+              "type": "practical"
+            }
+          ],
+          "chapter_count": 4,
+          "chapter_points": 160,
+          "boss_test_points": 100,
+          "total_points": 260
+        },
+        {
+          "id": "arabic",
+          "name_bn": "আরবি",
+          "name_en": "Arabic",
+          "verified": false,
+          "note": "58 lessons total; individual prose/poem titles incomplete in sources — DO NOT invent. Expand from printed contents before use as roadmap nodes.",
+          "sources": [],
+          "chapters": [
+            {
+              "n": 1,
+              "title_bn": "قسم النثر (গদ্য)",
+              "title_en": "Prose section — 22 lessons, 19 titles verified, 3 unverified",
+              "points": 100,
+              "type": "lesson"
+            },
+            {
+              "n": 2,
+              "title_bn": "قسم النظم (কবিতা)",
+              "title_en": "Poetry section — 17 poems, 9 titles verified, 8 unverified",
+              "points": 100,
+              "type": "lesson"
+            },
+            {
+              "n": 3,
+              "title_bn": "قسم الصرف",
+              "title_en": "Morphology — 10 lessons verified",
+              "points": 100,
+              "type": "lesson"
+            },
+            {
+              "n": 4,
+              "title_bn": "قسم النحو",
+              "title_en": "Syntax — 9 lessons verified",
+              "points": 100,
+              "type": "lesson"
+            }
+          ],
+          "chapter_count": 4,
+          "chapter_points": 400,
+          "boss_test_points": 100,
+          "total_points": 500
+        },
+        {
+          "id": "sanskrit",
+          "name_bn": "সংস্কৃত",
+          "name_en": "Sanskrit",
+          "verified": false,
+          "note": "39 lessons; lesson titles incomplete in sources — expand from printed contents before use.",
+          "sources": [],
+          "chapters": [
+            {
+              "n": 1,
+              "title_bn": "প্রথম ভাগ: গদ্য ও নাটক",
+              "title_en": "Part 1 Prose & Drama — 14 lessons, titles not enumerated in source",
+              "points": 100,
+              "type": "lesson"
+            },
+            {
+              "n": 2,
+              "title_bn": "দ্বিতীয় ভাগ: পদ্য",
+              "title_en": "Part 2 Poetry — 8 lessons, 1 title unverified",
+              "points": 100,
+              "type": "lesson"
+            },
+            {
+              "n": 3,
+              "title_bn": "তৃতীয় ভাগ: ব্যাকরণ",
+              "title_en": "Part 3 Grammar — 15 lessons verified",
+              "points": 100,
+              "type": "lesson"
+            },
+            {
+              "n": 4,
+              "title_bn": "চতুর্থ ভাগ: অনুবাদ ও শব্দকোষ",
+              "title_en": "Part 4 Translation & Glossary",
+              "points": 100,
+              "type": "lesson"
+            }
+          ],
+          "chapter_count": 4,
+          "chapter_points": 400,
+          "boss_test_points": 100,
+          "total_points": 500
+        }
+      ],
+      "totals": {
+        "subjects": 7,
+        "chapters": 59,
+        "points": 3140
+      }
+    }
+  },
+  "main_roadmap": {
+    "description": "Compulsory (with Islamic Studies as the one religion book — swap points if another religion chosen) + Science group",
+    "subjects": [
+      "bangla-sahitya",
+      "bangla-sohopath",
+      "bangla-grammar",
+      "english-for-today",
+      "english-grammar",
+      "mathematics",
+      "ict",
+      "islamic-studies",
+      "career",
+      "physical-education",
+      "physics",
+      "chemistry",
+      "biology",
+      "higher-mathematics",
+      "bgs"
+    ],
+    "totals": {
+      "subjects": 15,
+      "chapters": 253,
+      "points": 9370
+    }
+  },
+  "unlock_order": [
+    {
+      "stage": 1,
+      "name": "Foundations",
+      "subjects": [
+        "mathematics",
+        "english-for-today",
+        "bangla-sahitya",
+        "ict"
+      ],
+      "rule": "Chapters in book order; next chapter unlocks at quiz pass >=60%"
+    },
+    {
+      "stage": 2,
+      "name": "Science core",
+      "subjects": [
+        "physics",
+        "chemistry",
+        "biology",
+        "higher-mathematics"
+      ],
+      "rule": "Parallel tracks; Maths ch1-5 before Higher Maths ch5-6; Physics ch2-3 before ch10-12"
+    },
+    {
+      "stage": 3,
+      "name": "Language & society",
+      "subjects": [
+        "bangla-grammar",
+        "english-grammar",
+        "bgs",
+        "islamic-studies"
+      ],
+      "rule": "Grammar sections in order; BGS in order"
+    },
+    {
+      "stage": 4,
+      "name": "Boss tests",
+      "subjects": "all main subjects",
+      "rule": "Subject boss test (100 pts) unlocks when all chapters >= quiz pass; Misc spending unlocks progressively, full Misc at 3 boss tests"
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Feather — Parent Dashboard</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <div class="eyebrow">Feather · Family</div>
+      <h1>Screen Time</h1>
+      <div class="sub" id="header-sub">Child laptop</div>
+    </div>
+    <button class="icon-btn" id="refresh-btn" aria-label="Refresh">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>
+    </button>
+    <button class="icon-btn" id="theme-btn" aria-label="Toggle light or dark theme">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+  </header>
+
+  <div class="banner" id="sample-banner" role="status">
+    <span class="dot"></span>
+    <span><b>Sample data.</b> <span id="banner-detail">Agent not connected — showing a preview. Nothing here is real or saved.</span></span>
+    <button id="banner-connect">Connect</button>
+  </div>
+
+  <!-- Device -->
+  <section aria-labelledby="h-device">
+    <div class="sec-head"><h2 id="h-device">Device</h2><span id="device-updated"></span></div>
+    <div class="card hero">
+      <div class="hero-top">
+        <div class="tile lg" style="--c1:#5e5ce6;--c2:#0a84ff" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="11" rx="2"/><path d="M2 20h20"/></svg>
+        </div>
+        <div class="row-main">
+          <div class="hero-name" id="device-name">child-laptop</div>
+          <div class="status-line"><span class="pulse" id="status-dot"></span>
+            <span id="status-text">Checking…</span></div>
+        </div>
+      </div>
+      <div class="chips" id="device-chips"></div>
+      <div class="hero-actions">
+        <button class="btn btn-filled" id="lock-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+          Lock now</button>
+        <button class="btn btn-tonal" id="message-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-8 8H4l2.3-2.9A8 8 0 1 1 21 12Z"/></svg>
+          Send message</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Today usage -->
+  <section aria-labelledby="h-usage">
+    <div class="sec-head"><h2 id="h-usage">Today</h2><span id="usage-date"></span></div>
+    <div class="card">
+      <div class="usage-total"><span class="big" id="usage-total">—</span>
+        <span class="of" id="usage-of"></span></div>
+      <div class="hour-bars" id="hour-bars" aria-hidden="true"></div>
+      <div class="hour-axis"><span>12 AM</span><span>6 AM</span><span>12 PM</span>
+        <span>6 PM</span><span>Now</span></div>
+      <div id="usage-apps"></div>
+    </div>
+  </section>
+
+  <!-- Apps -->
+  <section aria-labelledby="h-apps">
+    <div class="sec-head"><h2 id="h-apps">Apps</h2><span>Allowlist &amp; daily limits</span></div>
+    <div class="card" id="app-list"></div>
+    <p class="sec-foot">Only allowed apps can open. A limit of “Off” means no daily
+      cap. “Switch off” closes the app right now without changing the allowlist.</p>
+  </section>
+
+  <!-- Websites -->
+  <section aria-labelledby="h-web">
+    <div class="sec-head"><h2 id="h-web">Websites</h2><span>Allowed sites only</span></div>
+    <div class="card">
+      <div id="website-list"></div>
+      <form class="add-row" id="website-form">
+        <input id="website-input" type="text" inputmode="url" autocomplete="off"
+          placeholder="Add a site, e.g. khanacademy.org" aria-label="Website to allow">
+        <button class="btn btn-tonal" type="submit">Add</button>
+      </form>
+    </div>
+    <p class="sec-foot">Subdomains of an allowed site are allowed too. Everything
+      else is blocked.</p>
+  </section>
+
+  <!-- Recent website visits -->
+  <section aria-labelledby="h-visits">
+    <div class="sec-head"><h2 id="h-visits">Recent visits</h2><span>Today</span></div>
+    <div class="card" id="visit-list"></div>
+  </section>
+
+  <!-- Schedule -->
+  <section aria-labelledby="h-schedule">
+    <div class="sec-head"><h2 id="h-schedule">Schedule</h2><span>Downtime</span></div>
+    <div class="card" id="schedule-list"></div>
+    <p class="sec-foot">During downtime the laptop locks except for apps you
+      always allow (set on the laptop policy).</p>
+  </section>
+
+  <!-- Coding stage -->
+  <section aria-labelledby="h-coding">
+    <div class="sec-head"><h2 id="h-coding">Coding stage</h2><span>Parent unlocks</span></div>
+    <div class="card" id="coding-stage"></div>
+    <p class="sec-foot">Stage 1 Python basics · Stage 2 Linux terminal ·
+      Stage 3 Arduino · Stage 4 real projects. Unlocking Stage 3 also
+      needs the Arduino flag file on the laptop (see coding/ROADMAP.md).</p>
+  </section>
+
+  <!-- Connection -->
+  <section aria-labelledby="h-conn">
+    <div class="sec-head"><h2 id="h-conn">Connection</h2><span>Feather agent</span></div>
+    <div class="card">
+      <div class="field"><label for="agent-url">Agent URL</label>
+        <input id="agent-url" type="url" inputmode="url" autocomplete="off"
+          spellcheck="false" placeholder="http://child-laptop:8765"></div>
+      <div class="field"><label for="agent-token">Token</label>
+        <input id="agent-token" type="password" autocomplete="off"
+          placeholder="Agent token"></div>
+      <div class="field">
+        <button class="btn btn-filled" id="connect-btn" style="flex:1">Save &amp; connect</button>
+        <button class="btn btn-plain" id="disconnect-btn">Use sample data</button>
+      </div>
+    </div>
+    <p class="sec-foot">Stored only in this browser (localStorage). Reachable over
+      your tailnet via MagicDNS — no public address needed.</p>
+  </section>
+
+  <footer>Feather Parent Dashboard · works offline on your tailnet</footer>
+</div>
+
+<dialog id="message-dialog" aria-labelledby="msg-title">
+  <h3 id="msg-title">Message to child laptop</h3>
+  <p>Shown full-screen on the laptop until dismissed.</p>
+  <textarea id="message-text" maxlength="280" placeholder="Dinner in 10 minutes…"></textarea>
+  <div class="dialog-actions">
+    <button class="btn btn-tonal" id="message-cancel">Cancel</button>
+    <button class="btn btn-filled" id="message-send">Send</button>
+  </div>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>

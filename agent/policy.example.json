@@ -1,0 +1,125 @@
+{
+  "api": {
+    "bind": "127.0.0.1",
+    "port": 8765,
+    "token": "CHANGE-ME-long-random-token"
+  },
+  "apps": [
+    {
+      "daily_limit_minutes": 120,
+      "enabled": true,
+      "exe": "/usr/bin/firefox",
+      "id": "org.mozilla.firefox",
+      "name": "Firefox"
+    },
+    {
+      "daily_limit_minutes": null,
+      "enabled": true,
+      "exe": "/usr/bin/gwenview",
+      "id": "org.kde.gwenview",
+      "name": "Image Viewer"
+    },
+    {
+      "daily_limit_minutes": 180,
+      "enabled": true,
+      "exe": "/usr/local/bin/feather-code",
+      "id": "feather-code",
+      "name": "Code (sandboxed)"
+    },
+    {
+      "daily_limit_minutes": 30,
+      "enabled": false,
+      "exe": "/usr/bin/example-game",
+      "id": "org.example.game",
+      "name": "Example Game (disabled)"
+    }
+  ],
+  "child_uid": 1001,
+  "child_user": "child",
+  "enforcement": {
+    "check_interval_seconds": 5,
+    "lock_command": "swaylock -f -c 101418",
+    "lock_mode": "notify",
+    "notify_command": "",
+    "watchdog_dry_run": true,
+    "watchdog_enabled": true
+  },
+  "schedule": {
+    "windows": [
+      {
+        "id": "weekday",
+        "label": "School days",
+        "enabled": true,
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "end": "20:00",
+        "start": "07:00"
+      },
+      {
+        "id": "weekend",
+        "label": "Weekend",
+        "enabled": true,
+        "days": [
+          5,
+          6
+        ],
+        "end": "21:00",
+        "start": "08:00"
+      }
+    ]
+  },
+  "system_whitelist": [
+    "sway",
+    "swaybar",
+    "swaylock",
+    "swayidle",
+    "swaymsg",
+    "dbus-daemon",
+    "dbus-broker",
+    "dbus-run-session",
+    "pipewire",
+    "pipewire-pulse",
+    "wireplumber",
+    "xdg-desktop-portal",
+    "xdg-desktop-portal-wlr",
+    "xdg-desktop-portal-gtk",
+    "gnome-keyring-daemon",
+    "gpg-agent",
+    "at-spi-bus-launcher",
+    "at-spi2-registryd",
+    "Xwayland",
+    "seatd",
+    "elogind",
+    "wpa_supplicant",
+    "dhcpcd",
+    "NetworkManager",
+    "iwd",
+    "tailscaled",
+    "feather_agent.py",
+    "feather_proxy.py"
+  ],
+  "version": 1,
+  "websites": [
+    {
+      "daily_limit_minutes": 120,
+      "domain": "khanacademy.org",
+      "enabled": true
+    },
+    {
+      "daily_limit_minutes": null,
+      "domain": "wikipedia.org",
+      "enabled": true
+    },
+    {
+      "daily_limit_minutes": 60,
+      "domain": "scratch.mit.edu",
+      "enabled": true
+    }
+  ],
+  "coding_stage": 1
+}

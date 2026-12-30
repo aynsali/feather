@@ -1,0 +1,9 @@
+# Feather agent (dinit). Runs as root: it must be able to stop the child's
+# apps and read system state.
+type = process
+command = /usr/local/bin/feather-agent
+env-file = /etc/feather/agent.env
+working-dir = /var/lib/feather
+restart = true
+logfile = /var/log/feather-agent.log
+depends-on = network

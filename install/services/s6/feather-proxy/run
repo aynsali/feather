@@ -1,0 +1,12 @@
+#!/bin/sh
+# Feather allowlist proxy (s6 longrun). Drops to feather so nftables
+# can exempt exactly this uid from the child's direct-web block.
+mkdir -p /var/lib/feather
+chown feather /var/lib/feather 2>/dev/null || true
+if [ -f /etc/feather/proxy.env ]; then
+	set -a
+	# shellcheck disable=SC1091
+	. /etc/feather/proxy.env
+	set +a
+fi
+exec s6-setuidgid feather /usr/local/bin/feather-proxy

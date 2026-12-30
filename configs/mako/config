@@ -1,0 +1,39 @@
+# Feather mako — near-solid notifications (must read at a glance),
+# Material large radius, Apple hairline. Max 3: calm, not a feed.
+font=Inter Medium 13
+background-color=#FFFFFFF2
+text-color=#1D1D1F
+border-color=#3C3C4333
+border-size=1
+border-radius=16
+width=360
+height=110
+margin=12
+padding=14,16
+icon-size=32
+max-icon-size=32
+max-visible=3
+layer=overlay
+anchor=top-right
+default-timeout=6000
+ignore-timeout=0
+markup=1
+actions=1
+history=1
+format=<b>%s</b>\n%b
+
+[urgency=low]
+background-color=#FFFFFFE6
+text-color=#48484A
+default-timeout=4000
+
+[urgency=normal]
+border-color=#3C3C4333
+
+[urgency=critical]
+background-color=#FFFFFF
+border-color=#FF3B30
+border-size=2
+default-timeout=0
+# Dark swap: background-color=#1C1C1EF2 text-color=#F5F5F7
+# border-color=#EBEBF533

@@ -1,0 +1,8 @@
+#!/bin/sh
+# Tailscale daemon (runit). NOTE: the tailscale-runit package usually ships
+# its own service; install.sh only installs this fallback if none exists.
+exec 2>&1
+mkdir -p /var/lib/tailscale /run/tailscale
+exec /usr/bin/tailscaled \
+	--state=/var/lib/tailscale/tailscaled.state \
+	--socket=/run/tailscale/tailscaled.sock

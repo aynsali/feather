@@ -1,0 +1,68 @@
+#!/usr/sbin/nft -f
+# Feather child-egress firewall (nftables, no systemd assumed).
+#
+# Load as root:   nft -f feather.nft
+# Check syntax:   nft -c -f feather.nft
+# Remove:         nft delete table inet feather
+#
+# Model: ONLY the child uid is restricted. The proxy and agent run as a
+# different user (e.g. `feather`), so their upstream traffic is untouched
+# by these rules and the proxy can reach the internet on the child's
+# behalf — for allowlisted domains only. Root/system services unaffected.
+#
+# Before loading, set the three defines below for the real machine:
+#   child_uid  — `id -u child`
+#   dns_server — the chosen resolver (must match /etc/resolv.conf; if the
+#                parent wants filtered DNS, point this at that resolver)
+#   proxy_port — feather_proxy.py --port (default 3128)
+#
+# Captive-portal mode: see ../README.md — a separate time-boxed table is
+# swapped in by the agent/parent and auto-reverts; it is NOT in this file
+# so the steady-state ruleset stays small and auditable.
+
+define child_uid  = 1001
+define dns_server = 1.1.1.3
+define proxy_port = 3128
+
+table inet feather {
+    chain child_egress {
+        type filter hook output priority 0; policy accept;
+
+        # Only the child's own processes are governed by this chain.
+        meta skuid != $child_uid accept
+
+        # Loopback: proxy (127.0.0.1:$proxy_port), agent API, local apps.
+        oifname "lo" accept
+
+        # Replies / already-established flows (e.g. incoming Tailscale
+        # dashboard connections are inbound; this covers their replies
+        # and any flow the rules below legitimately started).
+        ct state established,related accept
+        ct state invalid drop
+
+        # Tailscale: parent control plane + tailnet services.
+        oifname "tailscale0" accept
+
+        # DHCP so the child can join any WiFi (address assignment only;
+        # joining a network grants no general egress — see default drop).
+        udp sport 68 udp dport 67 accept
+        udp sport 546 udp dport 547 accept
+
+        # DNS to the chosen resolver ONLY (blocks DNS-tunnel / rogue
+        # resolver bypass; DoH is handled by proxy allowlist + Firefox
+        # policy, since DoH endpoints aren't allowlisted domains).
+        ip daddr $dns_server udp dport 53 accept
+        ip daddr $dns_server tcp dport 53 accept
+
+        # The filtering proxy is the child's only path to the web.
+        # (Also reachable via lo above; kept explicit for readability
+        # and in case loopback rules are ever tightened.)
+        ip daddr 127.0.0.1 tcp dport $proxy_port accept
+
+        # Everything else from the child uid: no direct web, no VPN
+        # endpoints, no DoH, no game servers, no exfiltration channel.
+        # Log (rate-limited) so bypass attempts are visible to the parent.
+        limit rate 10/minute log prefix "feather-child-egress-drop: " level info
+        drop
+    }
+}

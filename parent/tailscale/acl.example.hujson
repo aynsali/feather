@@ -1,0 +1,82 @@
+// Feather — Tailscale tailnet policy (HuJSON: JSON + comments + trailing commas)
+// Paste into: Tailscale admin console -> Access controls -> Edit file.
+// BEFORE SAVING: replace parent@example.com with Yunus's real tailnet login.
+// Agent port: 8765 (Feather agent). Change it here AND in the
+// dashboard connection settings if the agent slice picks a different port.
+//
+// Security model:
+//   * Child laptop is a TAGGED device (tag:child-laptop). Tagging replaces its
+//     user identity with the tag and disables key expiry by default, so it
+//     stays reachable for months without re-login — treat tag assignment as
+//     privileged and keep tagOwners narrow (admins only, below).
+//   * Parent devices may INITIATE to the child on SSH (22) + agent (8765) only.
+//   * The child may NOT initiate connections to parent devices: there is
+//     deliberately no grant with src tag:child-laptop. Tailscale grants are
+//     one-directional; return traffic for parent-initiated sessions still works.
+//   * No exit node / subnet routes for the child: nothing here approves them,
+//     and autoApprovers is empty. Do not add routes/exit-node approval for
+//     tag:child-laptop in the console. The child uses its local WiFi directly
+//     for internet; Tailscale is only the parent's control path.
+//   * Anything not granted is denied once this file replaces the default
+//     allow-all policy. Keep the admin console open while first applying it.
+{
+  // Who counts as "parent". Add a second parent/guardian login here if needed.
+  "groups": {
+    "group:parents": ["parent@example.com"],
+  },
+
+  // Only tailnet admins may assign the child tag. Empty list = admins only.
+  "tagOwners": {
+    "tag:child-laptop": [],
+  },
+
+  // Network grants (current recommended syntax; legacy "acls" not needed).
+  "grants": [
+    // Parent -> child: SSH + Feather agent only. Nothing else.
+    {
+      "src": ["group:parents"],
+      "dst": ["tag:child-laptop"],
+      "ip": ["tcp:22", "tcp:8765"],
+    },
+    // Parent devices can still reach each other (own devices).
+    // Remove this grant if the tailnet should be parent->child only.
+    {
+      "src": ["group:parents"],
+      "dst": ["autogroup:self"],
+      "ip": ["*"],
+    },
+    // NOTE: no grant for tag:child-laptop as a source, and no
+    // autogroup:internet / exit-node grant — child cannot initiate
+    // to parents and cannot use a parent device as an exit node.
+  ],
+
+  // Tailscale SSH (optional but recommended): lets the parent SSH in with
+  // tailnet identity instead of managing SSH keys on the child laptop.
+  // Requires `tailscale up --ssh` (or `tailscale set --ssh`) on the child
+  // AND the tcp:22 grant above. "check" forces periodic SSO re-auth.
+  // Replace "child" with the child's Linux username; keep root out unless
+  // there is a specific reason (use sudo from the child account instead).
+  "ssh": [
+    {
+      "action": "check",
+      "src": ["group:parents"],
+      "dst": ["tag:child-laptop"],
+      "users": ["child"],
+    },
+  ],
+
+  // No auto-approval of subnet routes or exit nodes for anyone.
+  "autoApprovers": {
+    "routes": {},
+    "exitNode": [],
+  },
+
+  // Policy tests: saving fails if a future edit widens access beyond this.
+  "tests": [
+    {
+      "src": "parent@example.com",
+      "accept": ["tag:child-laptop:22", "tag:child-laptop:8765"],
+      "deny": ["tag:child-laptop:80", "tag:child-laptop:443"],
+    },
+  ],
+}

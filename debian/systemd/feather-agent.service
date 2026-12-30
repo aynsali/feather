@@ -1,0 +1,47 @@
+# Feather enforcement agent (parent control / usage tracking).
+# Installed to: /etc/systemd/system/feather-agent.service
+#
+# CLI verified against ../../agent/feather_agent.py:
+#   --policy (default /etc/feather/policy.json)
+#   --db     (default /var/lib/feather/usage.db)
+#   --bind / --port override policy api.bind / api.port (not set here;
+#     set the Tailscale IP in policy.json, never 0.0.0.0)
+#   --enforce would turn watchdog dry-run OFF: deliberately NOT set.
+#     Dry-run is controlled by policy enforcement.watchdog_dry_run and
+#     stays ON until the parent turns it off after reading the logs.
+#   --no-sway / --no-watchdog / --verbose exist; not used. This base is
+#     Sway, which is what the agent's focus tracking speaks (SWAYSOCK).
+#
+# Runs as root on purpose: it must be able to stop the child's apps and
+# read the child's Sway socket. The child has no sudo and cannot stop it.
+# SWAYSOCK comes from /etc/feather/agent.env (written by install.sh);
+# the child's Sway config must symlink its socket to that stable path,
+# otherwise focus tracking idles (watchdog + API still enforce).
+
+[Unit]
+Description=Feather child-laptop agent (policy, usage, watchdog)
+Documentation=file:/opt/feather/agent/README.md
+After=network.target tailscaled.service
+Wants=network.target
+
+[Service]
+Type=simple
+User=root
+Group=root
+EnvironmentFile=-/etc/feather/agent.env
+ExecStart=/usr/bin/python3 /opt/feather/agent/feather_agent.py --policy /etc/feather/policy.json --db /var/lib/feather/usage.db
+Restart=on-failure
+RestartSec=5
+# Modest hardening only: the agent writes policy.json back, writes its
+# DB, signals child processes and connects to the Sway socket under
+# /run/user/<child-uid>. Stronger sandboxing is untested on the real
+# laptop; do not tighten blindly.
+ProtectSystem=true
+PrivateTmp=true
+ProtectHostname=true
+ProtectClock=true
+RestrictSUIDSGID=true
+LockPersonality=true
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,47 @@
+# Feather allowlist web proxy. Child browser traffic must go through it;
+# the nftables slice exempts exactly this service's uid from the
+# direct-web block, so it runs as the dedicated `feather` system user,
+# never as root and never as the child.
+# Installed to: /etc/systemd/system/feather-proxy.service
+#
+# CLI verified against ../../browser/proxy/feather_proxy.py:
+#   --policy (default /etc/feather/policy.json, website allowlist)
+#   --bind 127.0.0.1 --port 3128 (defaults, set explicitly anyway)
+#   --log (default /var/lib/feather/visits.jsonl)
+#   --agent-url (default http://127.0.0.1:8765)
+#   token via FEATHER_AGENT_TOKEN env (preferred over --agent-token),
+#     supplied by /etc/feather/proxy.env, mode 0640 root:feather.
+# NOTE: the allowlist is loaded once at start. Restart this service
+# after changing websites in the policy:
+#   sudo systemctl restart feather-proxy
+
+[Unit]
+Description=Feather allowlist web proxy
+After=network.target feather-agent.service
+Wants=network.target
+
+[Service]
+Type=simple
+User=feather
+Group=feather
+EnvironmentFile=-/etc/feather/proxy.env
+ExecStart=/usr/bin/python3 /opt/feather/proxy/feather_proxy.py --policy /etc/feather/policy.json --bind 127.0.0.1 --port 3128 --log /var/lib/feather/visits.jsonl --agent-url http://127.0.0.1:8765
+Restart=on-failure
+RestartSec=5
+StateDirectory=feather
+StateDirectoryMode=0750
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadWritePaths=/var/lib/feather
+ProtectHome=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectHostname=true
+ProtectClock=true
+CapabilityBoundingSet=
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+RestrictSUIDSGID=true
+LockPersonality=true
+
+[Install]
+WantedBy=multi-user.target

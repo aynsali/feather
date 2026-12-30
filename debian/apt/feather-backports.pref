@@ -1,0 +1,20 @@
+# Feather: trixie-backports is opt-in, package by package.
+# Installed to: /etc/apt/preferences.d/feather-backports.pref
+#
+# Everything from backports stays at priority 100 (never chosen over
+# stable, never pulled in by a plain upgrade) EXCEPT quickshell, which
+# is the one package Feather deliberately takes from backports because
+# Debian 13 stable does not ship it. Sway and everything else come
+# from stable. There is intentionally no Hyprland pin.
+#
+# Check the result with:  apt policy quickshell sway
+# quickshell should show the trixie-backports version as candidate,
+# sway should show the trixie (stable) version.
+
+Package: *
+Pin: release a=trixie-backports
+Pin-Priority: 100
+
+Package: quickshell
+Pin: release a=trixie-backports
+Pin-Priority: 990

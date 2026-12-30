@@ -1,0 +1,8 @@
+#!/bin/sh
+# Tailscale daemon (s6 longrun). NOTE: the tailscale-s6 package usually
+# ships its own service; install.sh only installs this fallback if none
+# exists.
+mkdir -p /var/lib/tailscale /run/tailscale
+exec /usr/bin/tailscaled \
+	--state=/var/lib/tailscale/tailscaled.state \
+	--socket=/run/tailscale/tailscaled.sock

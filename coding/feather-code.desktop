@@ -1,0 +1,22 @@
+[Desktop Entry]
+# Feather "Code" app. This launcher is the ONLY terminal-ish entry on the
+# app allowlist — never allowlist bare foot/geany/kate (their shells and
+# build buttons are unsandboxed). Install root-owned, e.g.:
+#   sudo install -o root -g root -m 0644 feather-code.desktop \
+#       /usr/share/applications/feather-code.desktop
+# Icon: "feather-code" — ship a squircle (rounded-square, iOS/Material style)
+# icon at /usr/share/icons/hicolor/scalable/apps/feather-code.svg with a
+# soft gradient tile + white </> glyph, matching the other Feather apps.
+# Do NOT add --net-approved here; network is a per-session parent decision.
+Type=Application
+Name=Code
+Comment=Write and run your own programs, safely
+Exec=/usr/local/bin/feather-code.sh
+Icon=feather-code
+Terminal=false
+Categories=Development;Education;
+Keywords=coding;python;terminal;editor;programming;
+StartupNotify=true
+StartupWMClass=feather-code
+X-Feather-Allowlist=code-sandbox
+X-Feather-Sandbox=bubblewrap-no-network

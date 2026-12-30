@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-30",
+  "updated_at": "2026-12-30",
+  "points": 65,
+  "total_earned": 125,
+  "total_spent": 60,
+  "streak": {
+    "current": 1,
+    "longest": 1,
+    "last_quest_date": "2026-12-30"
+  },
+  "progress": {
+    "mathematics": {
+      "1": {
+        "lesson": {
+          "done": true,
+          "date": "2026-12-30",
+          "points": 25
+        },
+        "quiz": {
+          "done": true,
+          "date": "2026-12-30",
+          "points": 13,
+          "score": 84
+        },
+        "notes": {
+          "done": true,
+          "date": "2026-12-30",
+          "points": 6
+        },
+        "revision": {
+          "done": true,
+          "date": "2026-12-30",
+          "points": 6
+        }
+      }
+    },
+    "physics": {
+      "1": {
+        "lesson": {
+          "done": true,
+          "date": "2026-12-30",
+          "points": 25
+        }
+      }
+    }
+  },
+  "unlocked_misc": [
+    {
+      "item": "video:how-bridges-work",
+      "cost": 60,
+      "date": "2026-12-30"
+    }
+  ],
+  "build": {
+    "current_stage": 1,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "Python basics",
+        "unlocked": true,
+        "progress_percent": 40,
+        "completed": false
+      },
+      {
+        "stage": 2,
+        "name": "Linux terminal skills",
+        "unlocked": false,
+        "progress_percent": 0,
+        "completed": false
+      },
+      {
+        "stage": 3,
+        "name": "Arduino",
+        "unlocked": false,
+        "progress_percent": 0,
+        "completed": false
+      },
+      {
+        "stage": 4,
+        "name": "Real projects",
+        "unlocked": false,
+        "progress_percent": 0,
+        "completed": false
+      }
+    ]
+  },
+  "activity_by_date": {
+    "2026-12-30": {
+      "lesson": 2,
+      "quiz": 1,
+      "notes": 1,
+      "revision": 1,
+      "quest_bonus_awarded": true
+    }
+  },
+  "ledger": [
+    {
+      "date": "2026-12-30",
+      "points": 25,
+      "type": "earn",
+      "subject": "mathematics",
+      "chapter": 1,
+      "part": "lesson"
+    },
+    {
+      "date": "2026-12-30",
+      "points": 13,
+      "type": "earn",
+      "subject": "mathematics",
+      "chapter": 1,
+      "part": "quiz"
+    },
+    {
+      "date": "2026-12-30",
+      "points": 6,
+      "type": "earn",
+      "subject": "mathematics",
+      "chapter": 1,
+      "part": "notes"
+    },
+    {
+      "date": "2026-12-30",
+      "points": 6,
+      "type": "earn",
+      "subject": "mathematics",
+      "chapter": 1,
+      "part": "revision"
+    },
+    {
+      "date": "2026-12-30",
+      "points": 25,
+      "type": "earn",
+      "subject": "physics",
+      "chapter": 1,
+      "part": "lesson"
+    },
+    {
+      "date": "2026-12-30",
+      "points": 30,
+      "type": "quest_bonus"
+    },
+    {
+      "date": "2026-12-30",
+      "points": 20,
+      "type": "gift",
+      "reason": "helped carry books"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "spend",
+      "points": -60,
+      "item": "video:how-bridges-work"
+    }
+  ]
+}

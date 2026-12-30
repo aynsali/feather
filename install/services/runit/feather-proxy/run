@@ -1,0 +1,13 @@
+#!/bin/sh
+# Feather allowlist proxy (runit). Runs as feather so nftables can
+# exempt exactly this uid from the child's direct-web block.
+exec 2>&1
+mkdir -p /var/lib/feather
+chown feather /var/lib/feather 2>/dev/null || true
+if [ -f /etc/feather/proxy.env ]; then
+	set -a
+	# shellcheck disable=SC1091
+	. /etc/feather/proxy.env
+	set +a
+fi
+exec chpst -u feather /usr/local/bin/feather-proxy

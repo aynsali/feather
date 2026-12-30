@@ -1,0 +1,29 @@
+# 99-feather-arduino.rules — Feather child laptop (Artix/Arch)
+#
+# Parent installs this root-owned (the child must never be able to edit it):
+#   sudo install -o root -g root -m 0644 99-feather-arduino.rules \
+#       /etc/udev/rules.d/99-feather-arduino.rules
+#   sudo usermod -aG uucp <child-user>     # Arch/Artix serial group is uucp
+#   sudo udevadm control --reload-rules && sudo udevadm trigger
+# Then the child logs out/in once (group membership is read at login) and
+# replugs the board.
+#
+# What it does: when one of these known Arduino-class USB-serial chips is
+# plugged in, its /dev/ttyACM* or /dev/ttyUSB* node becomes group uucp,
+# mode 0660 (owner+group read/write, nobody else). It does NOT make the
+# device world-writable (0666) and does NOT match arbitrary USB devices.
+# This rule alone grants nothing inside the Feather sandbox: the launcher
+# still only binds the node in for an approved --arduino session (see
+# ../README.md). ENV{ID_MM_DEVICE_IGNORE} stops ModemManager probing the
+# board as if it were a modem, which can break uploads.
+#
+# VID:PID verified 2026-12-29 (sources in ../README.md):
+#   2341:0043  Arduino Uno R3 (ATmega16U2 USB-serial)      -> /dev/ttyACM*
+#   1a86:7523  WCH CH340 (Nano/Uno clones)                 -> /dev/ttyUSB*
+#   10c4:ea60  Silicon Labs CP2102 (ESP32 DevKit etc.)     -> /dev/ttyUSB*
+# Add a line in the same shape for another board the parent has approved;
+# find its IDs with `lsusb` while it is plugged in. Never widen to a whole
+# vendor or to SUBSYSTEM=="usb" without a product ID.
+SUBSYSTEM=="tty", ATTRS{idVendor}=="2341", ATTRS{idProduct}=="0043", GROUP="uucp", MODE="0660", ENV{ID_MM_DEVICE_IGNORE}="1", TAG+="feather-arduino"
+SUBSYSTEM=="tty", ATTRS{idVendor}=="1a86", ATTRS{idProduct}=="7523", GROUP="uucp", MODE="0660", ENV{ID_MM_DEVICE_IGNORE}="1", TAG+="feather-arduino"
+SUBSYSTEM=="tty", ATTRS{idVendor}=="10c4", ATTRS{idProduct}=="ea60", GROUP="uucp", MODE="0660", ENV{ID_MM_DEVICE_IGNORE}="1", TAG+="feather-arduino"

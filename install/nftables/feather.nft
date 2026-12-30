@@ -1,0 +1,59 @@
+#!/usr/sbin/nft -f
+# Feather fallback firewall rules.
+#
+# Used ONLY if the agent//browser//configs/ slices provide no rules of
+# their own. install.sh substitutes __CHILD_USER__ and __PROXY_USER__.
+#
+# Idea:
+#   * Inbound: nothing, except SSH (22) and the Feather agent (8765)
+#     arriving over the Tailscale interface. No open ports on WiFi/LAN.
+#   * Outbound: the child account may NOT browse the web directly
+#     (ports 80/443 to anywhere except localhost are dropped), so the
+#     browser must use the allowlist proxy on 127.0.0.1:3128. The proxy
+#     runs as a different user and is not blocked. DNS stays allowed so
+#     WiFi captive portals work; DNS-over-TLS (853) is blocked.
+#
+# Test from the laptop keyboard before relying on this:
+#   nft -c -f /etc/feather/nftables.conf   # syntax check
+#   nft -f /etc/feather/nftables.conf      # load
+#   nft delete table inet feather          # ROLLBACK
+
+table inet feather
+delete table inet feather
+
+table inet feather {
+
+	chain input {
+		type filter hook input priority 0; policy drop;
+
+		iif "lo" accept
+		ct state established,related accept
+		ct state invalid drop
+
+		# Parent access only, and only over Tailscale.
+		iifname "tailscale0" tcp dport { 22, 8765 } accept
+
+		# DHCP replies (joining WiFi) and ping.
+		udp sport 67 udp dport 68 accept
+		udp6 sport 547 udp6 dport 546 accept
+		ip protocol icmp accept
+		ip6 nexthdr icmpv6 accept
+	}
+
+	chain forward {
+		type filter hook forward priority 0; policy drop;
+	}
+
+	chain output {
+		type filter hook output priority 0; policy accept;
+
+		# Child: no direct web. Localhost (the proxy) is fine.
+		meta skuid "__CHILD_USER__" ip daddr != 127.0.0.1 tcp dport { 80, 443 } drop
+		meta skuid "__CHILD_USER__" ip6 daddr != ::1 tcp dport { 80, 443 } drop
+
+		# Child: no DNS-over-TLS bypass. Plain DNS (53) stays allowed
+		# for captive portals; see GUIDE.md honest limits.
+		meta skuid "__CHILD_USER__" tcp dport 853 drop
+		meta skuid "__CHILD_USER__" udp dport 853 drop
+	}
+}

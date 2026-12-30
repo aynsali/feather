@@ -1,0 +1,52 @@
+{
+  "policies": {
+    "WebsiteFilter": {
+      "Block": [
+        "<all_urls>"
+      ],
+      "Exceptions": [
+        "*://khanacademy.org/*",
+        "*://*.khanacademy.org/*",
+        "*://wikipedia.org/*",
+        "*://*.wikipedia.org/*",
+        "*://scratch.mit.edu/*",
+        "*://*.scratch.mit.edu/*"
+      ]
+    },
+    "DisablePrivateBrowsing": true,
+    "DNSOverHTTPS": {
+      "Enabled": false,
+      "Locked": true
+    },
+    "BlockAboutConfig": true,
+    "BlockAboutAddons": true,
+    "BlockAboutProfiles": true,
+    "BlockAboutSupport": true,
+    "ExtensionSettings": {
+      "*": {
+        "installation_mode": "blocked"
+      }
+    },
+    "Proxy": {
+      "Mode": "manual",
+      "HTTPProxy": "127.0.0.1:3128",
+      "SSLProxy": "127.0.0.1:3128",
+      "UseHTTPProxyForAllProtocols": true,
+      "Passthrough": "",
+      "Locked": true
+    },
+    "Homepage": {
+      "URL": "file:///usr/share/feather/start.html",
+      "Locked": true,
+      "StartPage": "homepage"
+    },
+    "NewTabPage": false,
+    "NoDefaultBookmarks": true,
+    "DisablePocket": true,
+    "DisableTelemetry": true,
+    "DisableFirefoxStudies": true,
+    "OfferToSaveLogins": false,
+    "PasswordManagerEnabled": false,
+    "DontCheckDefaultBrowser": true
+  }
+}

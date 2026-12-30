@@ -1,0 +1,10 @@
+# Feather zram swap, for the Debian `zram-tools` package.
+# Installed to: /etc/default/zramswap  (then: systemctl restart zramswap)
+#
+# 50% of 4GB = a 2GB compressed swap device. That is the whole swap
+# story on purpose: no swap partition/file on the HDD, and therefore
+# no hibernation (suspend-to-RAM still works). If the laptop later
+# gets more RAM, PERCENT can stay as it is.
+ALGO=zstd
+PERCENT=50
+PRIORITY=100

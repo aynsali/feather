@@ -1,0 +1,32 @@
+# Feather swaylock — dimmed fake-glass wallpaper + one calm ring.
+# Install to ~/.config/swaylock/config ; swayidle/sway call plain `swaylock -f`.
+# Image is the 35%-dimmed lock variant (HIG clear-glass dimming rule),
+# generated per configs/wallpaper/README.md.
+image=~/.config/feather/wallpaper-lock.jpg
+scaling=fill
+font=Inter
+font-size=16
+indicator-radius=90
+indicator-thickness=8
+indicator-caps-lock
+show-failed-attempts
+ignore-empty-password
+# Ring states: idle hairline, typing accent, verify green, wrong red.
+inside-color=FFFFFFCC
+inside-clear-color=FFFFFFCC
+inside-ver-color=FFFFFFCC
+inside-wrong-color=FFFFFFCC
+ring-color=3C3C434D
+ring-clear-color=007AFF
+ring-ver-color=34C759
+ring-wrong-color=FF3B30
+key-hl-color=007AFF
+bs-hl-color=FF9500
+text-color=1D1D1F
+text-clear-color=1D1D1F
+text-ver-color=1D1D1F
+text-wrong-color=FF3B30
+line-uses-inside
+separator-color=00000000
+# No clock in vanilla swaylock (that is swaylock-effects, a fork).
+# Deliberately not depended on; the ring + dimmed wallpaper is the design.

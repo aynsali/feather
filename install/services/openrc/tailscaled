@@ -1,0 +1,17 @@
+#!/sbin/openrc-run
+# Tailscale daemon. NOTE: the tailscale-openrc package usually ships its own
+# service; install.sh only installs this fallback if none exists.
+description="Tailscale VPN daemon"
+command="/usr/bin/tailscaled"
+command_args="--state=/var/lib/tailscale/tailscaled.state --socket=/run/tailscale/tailscaled.sock"
+command_background="yes"
+pidfile="/run/tailscaled.pid"
+
+depend() {
+	need net
+	after firewall
+}
+
+start_pre() {
+	checkpath --directory --mode 0755 /var/lib/tailscale /run/tailscale
+}

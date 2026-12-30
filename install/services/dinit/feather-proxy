@@ -1,0 +1,10 @@
+# Feather allowlist proxy (dinit). Runs as feather so nftables can
+# exempt exactly this uid from the child's direct-web block.
+type = process
+command = /usr/local/bin/feather-proxy
+run-as = feather
+env-file = /etc/feather/proxy.env
+working-dir = /var/lib/feather
+restart = true
+logfile = /var/log/feather-proxy.log
+depends-on = network

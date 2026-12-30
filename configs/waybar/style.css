@@ -1,0 +1,140 @@
+/* Feather Waybar — fake glass over pre-blurred wallpaper.
+   No backdrop-filter: GTK/Waybar cannot blur, and vanilla Sway cannot
+   either. The blur is baked into the wallpaper (see wallpaper/README.md).
+   Tokens: research/design-tokens.md (Light default; dark swap at bottom). */
+
+* {
+  font-family: "Inter", "DejaVu Sans", sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  /* Tabular numbers: clock/battery/volume never jitter. */
+  font-feature-settings: "tnum" 1;
+  border: none;
+  border-radius: 0;
+  min-height: 0;
+}
+
+window#waybar {
+  /* Apple light material: white ~72% (HIG sidebar 60-70%, raised for
+     legibility). Flush like a macOS menu bar — no floating radius. */
+  background: rgba(255, 255, 255, 0.72);
+  color: #1d1d1f;
+  border-bottom: 1px solid rgba(60, 60, 67, 0.18);
+}
+
+window#waybar.hidden {
+  opacity: 0.2;
+}
+
+tooltip {
+  background: rgba(255, 255, 255, 0.95);
+  border: 1px solid rgba(60, 60, 67, 0.18);
+  border-radius: 12px;
+}
+tooltip label {
+  color: #1d1d1f;
+  padding: 4px 6px;
+}
+
+/* Workspaces: Material 3 full-radius pills, segmented-control feel. */
+#workspaces {
+  margin: 4px 2px 4px 8px;
+  padding: 2px;
+  background: rgba(60, 60, 67, 0.08);
+  border-radius: 999px;
+}
+#workspaces button {
+  padding: 2px 12px;
+  margin: 0 1px;
+  color: #48484a;
+  background: transparent;
+  border-radius: 999px;
+  transition: background-color 150ms cubic-bezier(0.2, 0, 0, 1),
+              color 150ms cubic-bezier(0.2, 0, 0, 1);
+}
+#workspaces button:hover {
+  background: rgba(0, 122, 255, 0.12);
+  color: #1d1d1f;
+  box-shadow: none;
+  text-shadow: none;
+}
+#workspaces button.focused {
+  background: #007aff;
+  color: #ffffff;
+  font-weight: 600;
+}
+#workspaces button.urgent {
+  background: #ff3b30;
+  color: #ffffff;
+}
+
+#window {
+  margin-left: 10px;
+  color: #48484a;
+  font-weight: 500;
+}
+window#waybar.empty #window {
+  background: transparent;
+}
+
+#clock {
+  color: #1d1d1f;
+  font-weight: 600;
+  padding: 0 12px;
+}
+
+#network,
+#pulseaudio,
+#battery,
+#tray {
+  padding: 0 10px;
+  margin: 4px 0;
+  color: #1d1d1f;
+  border-radius: 999px;
+  transition: background-color 150ms cubic-bezier(0.2, 0, 0, 1);
+}
+#network:hover,
+#pulseaudio:hover,
+#battery:hover {
+  background: rgba(60, 60, 67, 0.08);
+}
+#tray {
+  margin-right: 8px;
+  padding: 0 6px;
+}
+#tray > .passive {
+  -gtk-icon-effect: dim;
+}
+#tray > .needs-attention {
+  -gtk-icon-effect: highlight;
+  background: rgba(255, 149, 0, 0.18);
+}
+
+#network.disconnected {
+  color: #8e8e93;
+}
+#pulseaudio.muted {
+  color: #8e8e93;
+}
+#battery.warning {
+  color: #ff9500;
+  font-weight: 600;
+}
+#battery.critical {
+  color: #ff3b30;
+  font-weight: 600;
+}
+#battery.charging,
+#battery.plugged {
+  color: #34c759;
+}
+
+/* Dark swap (uncomment block, comment the light values above):
+   window#waybar { background: rgba(28,28,30,0.65); color: #f5f5f7;
+                   border-bottom-color: rgba(84,84,88,0.60); }
+   #workspaces { background: rgba(235,235,245,0.10); }
+   #workspaces button { color: rgba(235,235,245,0.60); }
+   #workspaces button.focused { background: #0a84ff; }
+   #window, #clock, #network, #pulseaudio, #battery { color: #f5f5f7; }
+   tooltip { background: rgba(28,28,30,0.92); }
+   tooltip label { color: #f5f5f7; } */

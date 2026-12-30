@@ -1,0 +1,31 @@
+# Feather inbound protection — appended by install.sh to the browser
+# slice's egress rules (browser/nftables/feather.nft), which only govern
+# the child's outbound traffic. This table closes the inbound side:
+# nothing on WiFi/LAN may connect in; SSH (22) and the Feather agent
+# (8765) are reachable only over the Tailscale interface.
+#
+# Rollback:  nft delete table inet feather_input
+
+table inet feather_input
+delete table inet feather_input
+
+table inet feather_input {
+	chain input {
+		type filter hook input priority 0; policy drop;
+
+		iif "lo" accept
+		ct state established,related accept
+		ct state invalid drop
+
+		iifname "tailscale0" tcp dport { 22, 8765 } accept
+
+		udp sport 67 udp dport 68 accept
+		udp6 sport 547 udp6 dport 546 accept
+		ip protocol icmp accept
+		ip6 nexthdr icmpv6 accept
+	}
+
+	chain forward {
+		type filter hook forward priority 0; policy drop;
+	}
+}

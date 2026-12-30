@@ -1,0 +1,32 @@
+#!/bin/sh
+# Feather session starter (antiX, no systemd/elogind).
+# Run from TTY login as child:  feather-session
+# seatd must already run (runit service); LIBSEAT_BACKEND forces it so
+# libseat never hunts for logind. XDG_RUNTIME_DIR: turnstile creates it
+# on antiX 26; if absent (plain TTY), make a private one under /run/user.
+set -eu
+export LIBSEAT_BACKEND=seatd
+export XDG_CURRENT_DESKTOP=sway
+export XDG_SESSION_TYPE=wayland
+if [ -z "${XDG_RUNTIME_DIR:-}" ] || [ ! -d "$XDG_RUNTIME_DIR" ]; then
+  XDG_RUNTIME_DIR="/run/user/$(id -u)"
+  if [ ! -d "$XDG_RUNTIME_DIR" ]; then
+    # /run/user may not exist without logind/turnstile; fall back to /tmp
+    # (private, 0700). PipeWire/Sway sockets live here.
+    XDG_RUNTIME_DIR="/tmp/feather-runtime-$(id -u)"
+    mkdir -p "$XDG_RUNTIME_DIR"
+  fi
+  chmod 700 "$XDG_RUNTIME_DIR" 2>/dev/null || true
+  export XDG_RUNTIME_DIR
+fi
+# Audio: PipeWire user daemons (no systemd user units on antiX).
+# Sway config also tries to start these; pgrep guards avoid duplicates.
+for d in pipewire wireplumber pipewire-pulse; do
+  command -v "$d" >/dev/null 2>&1 || continue
+  pgrep -x "$d" >/dev/null 2>&1 || "$d" >/dev/null 2>&1 &
+done
+# dbus session bus for portals/polkit/NM applets.
+if command -v dbus-run-session >/dev/null 2>&1; then
+  exec dbus-run-session sway "$@"
+fi
+exec sway "$@"

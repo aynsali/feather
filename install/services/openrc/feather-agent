@@ -1,0 +1,24 @@
+#!/sbin/openrc-run
+# Feather agent (parent control / usage tracking). Runs as root: it must be
+# able to stop the child's apps and read system state.
+description="Feather child-laptop agent"
+command="/usr/local/bin/feather-agent"
+command_background="yes"
+pidfile="/run/feather-agent.pid"
+output_log="/var/log/feather-agent.log"
+error_log="/var/log/feather-agent.log"
+
+depend() {
+	need net
+	after tailscaled tailscale
+}
+
+start_pre() {
+	checkpath --directory --mode 0755 /var/lib/feather /run
+	if [ -f /etc/feather/agent.env ]; then
+		set -a
+		# shellcheck disable=SC1091
+		. /etc/feather/agent.env
+		set +a
+	fi
+}
